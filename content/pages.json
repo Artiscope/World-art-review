@@ -80,6 +80,10 @@
                 "#library"
               ],
               [
+                "Learn to look",
+                "#learn"
+              ],
+              [
                 "Original or print?",
                 "#a-original-vs-print"
               ],
@@ -249,6 +253,14 @@
                 "href": "#play",
                 "count": "quiz",
                 "unit": "round"
+              },
+              {
+                "n": "07",
+                "name": "Learn to Look",
+                "desc": "A short course. How to look at a work, then how to read prices, editions and paperwork before you buy, with small tasks.",
+                "href": "#learn",
+                "count": "course",
+                "unit": "lesson"
               }
             ]
           }

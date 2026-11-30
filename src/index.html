@@ -1160,6 +1160,63 @@ header .hdr .right .hsearch,.hdr .right button.hsearch{display:inline-flex;align
 @media (max-width:639px){header .hdr .right .hsearch,.hdr .right button.hsearch{padding:.4rem .15rem;margin:0}}
 .hdr .right .wordbtn:focus-visible{outline-width:2px;outline-offset:2px}
 .saved-item,.nb-note{border-radius:12px}
+/* ---------- Looking and collecting course, 30 November 2026 ----------
+   Built from the quiz's own pieces (frame, answer buttons, score panel), with the same curved corners. */
+.cr{max-width:72rem;padding:0 1.5rem 5rem}
+@media (min-width:640px){.cr{padding:0 2.5rem 6rem}}
+.cr-nav{display:flex;gap:.45rem;overflow-x:auto;padding:.1rem 0 1rem;margin-bottom:1.25rem;scrollbar-width:thin}
+.cr-nav .chip{flex:0 0 auto;gap:.35rem;font-family:var(--sans);font-size:.82rem;height:2.4rem;padding:0 1rem;white-space:nowrap;cursor:pointer;border:0}
+.cr-nav .chip.on{background:var(--aubergine);color:var(--paper)}
+.cr-nav .chip svg{width:.95rem;height:.95rem}
+.cr-one{max-width:46rem}
+.cr-frame{aspect-ratio:auto;background:var(--paper-deep)}
+.cr-frame img{position:relative;inset:auto;height:auto;max-height:78vh;object-fit:contain}
+.cr-text{font-size:1rem;margin-bottom:1.25rem}
+.cr-q{font-family:var(--display);font-size:calc(1.3rem * var(--h-scale, 1));line-height:1.25;margin:1.5rem 0 .5rem;color:var(--aubergine)}
+.cr-choices{grid-template-columns:1fr}
+.cr-answer{margin-top:1.25rem;font-size:.98rem}
+.cr-spot{all:unset;box-sizing:border-box;position:absolute;width:2.6rem;height:2.6rem;margin:-1.3rem 0 0 -1.3rem;border-radius:999px;background:var(--page);color:var(--aubergine-ink);display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-weight:600;font-size:.95rem;cursor:pointer;box-shadow:0 0 0 .35rem rgba(251,250,247,.45);transition:background .2s,color .2s,transform .3s var(--ease-expo)}
+.cr-spot:hover{transform:scale(1.08)}
+.cr-spot:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.cr-spot.seen{background:var(--aubergine);color:var(--paper)}
+.cr-found{font-family:var(--sans);font-size:.85rem;color:var(--muted);margin:.25rem 0 .75rem}
+.cr-found:empty{display:none}
+.cr-note{background:var(--mist);color:var(--aubergine-ink);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.6rem;opacity:.72}
+.cr-note.on{opacity:1}
+.cr-note strong{display:block;font-family:var(--sans);font-size:.8rem;font-weight:600;margin-bottom:.25rem}
+.cr-note p{font-size:.95rem;line-height:1.55}
+.cr-lot{background:var(--paper);border-radius:18px;padding:1.25rem 1.4rem;margin:0 0 .5rem}
+.cr-lot-h{font-family:var(--display);font-size:calc(1.15rem * var(--h-scale, 1));line-height:1.3}
+.cr-lot-m{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin-top:.3rem}
+.cr-lot dl{display:grid;gap:.5rem;margin:.9rem 0 .2rem}
+.cr-lot dl div{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;background:var(--page);border-radius:12px;padding:.6rem .85rem}
+.cr-lot dt{font-size:.92rem;line-height:1.4}
+.cr-lot dd{font-family:var(--sans);font-weight:600;font-size:.95rem;white-space:nowrap;color:var(--aubergine)}
+.cr-cards{display:grid;grid-template-columns:1fr;gap:.75rem}
+@media (min-width:760px){.cr-cards{grid-template-columns:1fr 1fr}}
+.cr-card{background:var(--paper);border-radius:18px;padding:1.1rem 1.2rem}
+.cr-card.is-right{background:var(--mist)}
+.cr-card-t{font-family:var(--display);font-size:calc(1.05rem * var(--h-scale, 1));line-height:1.3}
+.cr-card-m{font-family:var(--sans);font-size:.8rem;line-height:1.5;color:var(--muted);margin-top:.3rem}
+.cr-bins{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.cr-bin{all:unset;box-sizing:border-box;cursor:pointer;border-radius:999px;padding:.55rem 1rem .5rem;background:var(--page);color:var(--aubergine-ink);font-family:var(--sans);font-size:.85rem;font-weight:500;transition:background .2s,color .2s}
+.cr-bin:hover{background:var(--mist-deep)}
+.cr-bin:focus-visible{outline:2px solid var(--aubergine);outline-offset:2px}
+.cr-bin[disabled]{cursor:default}
+.cr-bin.right{background:var(--aubergine);color:var(--paper)}
+.cr-bin.wrong{color:var(--soft);text-decoration:line-through}
+.cr-card-r{font-size:.9rem;line-height:1.5;margin-top:.7rem}
+.cr-check{list-style:none;padding:0;margin:.25rem 0 .5rem;display:grid;gap:.45rem}
+.cr-check label{display:flex;gap:.8rem;align-items:flex-start;background:var(--paper);border-radius:12px;padding:.8rem 1rem;cursor:pointer;font-size:.98rem;line-height:1.45}
+.cr-check input{width:1.15rem;height:1.15rem;margin-top:.15rem;accent-color:var(--aubergine);flex:0 0 auto}
+.cr-read{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;margin:1.25rem 0 .5rem;font-size:.95rem}
+.cr-read span{width:100%;font-family:var(--sans);font-size:.8rem;color:var(--muted)}
+.cr-read a,.sq-end .vlink{color:var(--gold-text);text-decoration:underline;text-underline-offset:.2em}
+.cr-acts{margin-top:1.5rem}
+.cr-promo{max-width:72rem;padding:0 1.5rem 1.75rem;font-size:1rem}
+@media (min-width:640px){.cr-promo{padding:0 2.5rem 2rem}}
+.cr-promo a{color:var(--gold-text);text-decoration:underline;text-underline-offset:.2em}
+@media (max-width:640px){.cr-acts .btn{flex:1 1 auto;justify-content:center}}
 </style>
 </head>
 <body>
@@ -1192,6 +1249,7 @@ header .hdr .right .hsearch,.hdr .right button.hsearch{display:inline-flex;align
       <a href="#reviews" data-menu-close>Reviews</a>
       <a href="#explained" data-menu-close>Art Explained</a>
       <a href="#library" data-menu-close>Collector's Library</a>
+      <a href="#learn" data-menu-close>Learn to look</a>
       <a href="#play" data-menu-close>Whose style is it?</a>
       <a href="#standards" data-menu-close>How we research</a>
     </nav>
@@ -2066,7 +2124,7 @@ function footerOnly(){
    HOMEPAGE
    ========================================================= */
 const plural = (n, w) => `${n} ${w}${n===1?'':'s'}`;
-const COUNTS = { quiz: () => sqRounds().length, artists: () => ARTISTS.filter(a=>a.published).length, reviews: () => ARTICLES.filter(a=>a.section==='reviews').length, explained: () => ARTICLES.filter(a=>a.section==='explained').length, library: () => ARTICLES.filter(a=>a.section==='library').length, guides: () => (typeof GUIDES !== 'undefined' ? GUIDES.length : 0), articles: () => ARTICLES.length, sources: () => Object.keys(SOURCES).length };
+const COUNTS = { quiz: () => sqRounds().length, course: () => crLessons().length, artists: () => ARTISTS.filter(a=>a.published).length, reviews: () => ARTICLES.filter(a=>a.section==='reviews').length, explained: () => ARTICLES.filter(a=>a.section==='explained').length, library: () => ARTICLES.filter(a=>a.section==='library').length, guides: () => (typeof GUIDES !== 'undefined' ? GUIDES.length : 0), articles: () => ARTICLES.length, sources: () => Object.keys(SOURCES).length };
 const SECTION_INFO = (((PAGES.pages.home.sections.find(x=>x.type==='section-list')||{settings:{rows:[]}}).settings.rows||[]).filter(x => !(x && x.hidden === true))).map(r => ({...r, count: COUNTS[r.count] || (()=>0)}));
 
 /* a list of names where one can be hidden: "name" or {v:"name", hidden:true} */
@@ -2617,7 +2675,8 @@ function tileCard(a, i){
 }
 function sectionPage(section, eyebrow, titleLines, dek){
   const tiles = section==='reviews' || section==='explained';
-  return () => shell(listHead(section, eyebrow, titleLines, dek) + (tiles ? `<div class="tiles">${ARTICLES.filter(a=>a.section===section).map(tileCard).join('')}</div>` : `<div class="list">${ARTICLES.filter(a=>a.section===section).map(listRow).join('')}</div>`));
+  const promo = (section==='library' || section==='explained') && crLessons().length ? `<p class="cr-promo"><a href="#learn">${W("cr.promo", "New to this? Take the short course, Learn to look, then to buy: {n} lessons with small tasks.", {n:String(crLessons().length)})}</a></p>` : '';
+  return () => shell(listHead(section, eyebrow, titleLines, dek) + promo + (tiles ? `<div class="tiles">${ARTICLES.filter(a=>a.section===section).map(tileCard).join('')}</div>` : `<div class="list">${ARTICLES.filter(a=>a.section===section).map(listRow).join('')}</div>`));
 }
 pages.explained = sectionPage('explained','Art Explained',[{t:'How the work is made,'},{t:'and why it matters'}],'Plain-language guides to the techniques, materials and ideas behind the artworks.');
 pages.library = sectionPage('library',"Collector's Library",[{t:'Buy with your'},{t:'eyes open'}],'Practical, independent guidance on researching artists, understanding what you are buying and keeping good records.');
@@ -2713,6 +2772,130 @@ function sqEnd(box){
     const out = $('sqShared'), full = text + ' ' + url;
     if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(full).then(()=>{ out.textContent = 'Copied. Paste it wherever you like.'; }, ()=>{ out.textContent = full; }); else out.textContent = full;
   });
+}
+/* Looking and collecting: a short course. Nine lessons, each with a small task, read from
+   content/site.json under "course". Every fact carries a numbered source; our own reading of a
+   picture is labelled as ours. Progress stays on the reader's own device. */
+let CR = null;
+function crLessons(){ return ((typeof COURSE!=='undefined' && COURSE.lessons)||[]).filter(l => l && l.hidden !== true); }
+function crLoad(){ let s = {}; try{ s = JSON.parse(localStorage.getItem('war-course')||'{}') || {}; }catch(e){ s = {}; } s.done = Array.isArray(s.done) ? s.done : []; s.first = s.first && typeof s.first === 'object' ? s.first : {}; s.checks = Array.isArray(s.checks) ? s.checks : []; return s; }
+function crSave(){ if(!CR) return; try{ localStorage.setItem('war-course', JSON.stringify({done:CR.s.done, first:CR.s.first, checks:CR.s.checks, at:CR.i})); }catch(e){} }
+function crDone(id){ if(CR && CR.s.done.indexOf(id) < 0){ CR.s.done.push(id); crSave(); crNav(); } }
+pages.learn = () => {
+  const n = crLessons().length;
+  return shell(pageHead(W("cr.eyebrow", "A short course"),[{t:W("cr.title1", "Learn to look,")},{t:W("cr.title2", "then to buy")}],
+    W("cr.dek", "Nine short lessons. The first four are about looking: surface, colour, materials and condition. The other five are about what to understand before you buy: editions, auction prices, single results, paperwork and money. Each has a small task, using real works and real sales.")) +
+    `<div class="cr" id="cr"><noscript><p>The tasks need JavaScript. The same lessons are in our guides, starting with <a href="#a-how-to-look-at-a-painting">How to look at a painting in ten minutes</a>.</p></noscript></div>
+    <div class="cr" style="padding-top:0"><div class="sq-about prose">
+      <h2>${W("cr.how", "About this course")}</h2>
+      <p>The course has ${n} lessons and takes about twenty minutes. You can take them in any order. Your answers and the lessons you have finished stay on your own device.</p>
+      <p>Every figure comes from an auction house's own lot page or a named report, linked in the sources under each lesson. Where we describe what we see in a picture, it is marked as our reading. The photographs are free to reuse and credited.</p>
+      <p>This is general education about art and the art market. It is not financial advice, and nothing here is a recommendation to buy or sell any work. Prices can fall as well as rise. Artiscope, which publishes this site, sells work by some of the artists we cover.</p>
+    </div></div>`);
+};
+function crStart(){
+  const s = crLoad(), all = crLessons();
+  const at = Number.isInteger(s.at) && s.at >= 0 && s.at < all.length ? s.at : 0;
+  CR = { lessons: all, i: at, s };
+  crDraw();
+}
+function crNav(){
+  const nav = $('crNav'); if(!nav || !CR) return;
+  nav.innerHTML = CR.lessons.map((l, k) => `<button type="button" class="chip${k===CR.i?' on':''}${CR.s.done.indexOf(l.id)>=0?' done':''}" data-cr-go="${k}"${k===CR.i?' aria-current="step"':''}>${CR.s.done.indexOf(l.id)>=0?'<svg aria-hidden="true"><use href="#sym-tick"/></svg>':''}${esc(l.title)}</button>`).join('');
+  nav.querySelectorAll('[data-cr-go]').forEach(b => b.addEventListener('click', () => { CR.i = +b.dataset.crGo; crSave(); crDraw(); crTop(); }));
+  const c = $('crCount'); if(c) c.textContent = W("cr.done-count", "{n} of {total} done", {n:String(CR.s.done.filter(id => CR.lessons.some(l => l.id===id)).length), total:String(CR.lessons.length)});
+}
+function crTop(){ const t = $('cr'); if(t) scrollToEl(t, 90); }
+function crLink(r){ const ext = /^https?:/.test(r[1]); return `<a class="vlink" href="${esc(r[1])}"${ext?' target="_blank" rel="noopener"':''}>${esc(r[0])}</a>`; }
+function crDraw(){
+  const box = $('cr'); if(!box || !CR) return;
+  if(CR.i >= CR.lessons.length) return crEnd(box);
+  const l = CR.lessons[CR.i], t = l.task || {}, k = CR.i, last = k + 1 >= CR.lessons.length;
+  const z = Math.max(1, Math.min(4, +l.zoom || 1));
+  const fig = l.image ? `<div><figure class="sq-frame cr-frame${t.type==='spot'?' whole':''}" id="crFrame"><img src="${esc(l.image)}" alt="${esc(l.altBefore || l.alt || '')}"${z>1?` style="transform-origin:${esc(l.focus||'50% 50%')};transform:scale(${z})"`:''}>
+      ${t.type==='spot' ? (t.spots||[]).map((p, j) => `<button type="button" class="cr-spot" data-spot="${j}" style="left:${+p.x}%;top:${+p.y}%" aria-label="${esc(p.label)}"><span>${j+1}</span></button>`).join('') : ''}</figure>
+      <p class="sq-cap">${esc(l.work||'')}. ${l.creditHref ? `<a href="${esc(l.creditHref)}" rel="noopener" target="_blank">${esc(l.credit||'')}</a>` : esc(l.credit||'')}</p></div>` : '';
+  const lot = l.lot ? `<div class="cr-lot"><p class="cr-lot-h">${l.lot.title}</p><p class="cr-lot-m">${esc(l.lot.house)}, ${esc(l.lot.date)}${(l.lot.src||[]).map(id => `<sup class="cite"><a data-src="${esc(id)}">${esc(id)}</a></sup>`).join('')}</p><dl>${(l.lot.rows||[]).map(r => `<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('')}</dl>${l.lot.note?`<p class="cr-lot-m">${esc(l.lot.note)}</p>`:''}</div>` : '';
+  let task = '';
+  if(t.type === 'choice'){
+    task = `<div class="sq-choices cr-choices" role="group" aria-label="${esc(t.prompt||'')}">${(t.options||[]).map((o, j) => `<button class="sq-choice" type="button" data-cr-opt="${j}">${esc(o[0])}</button>`).join('')}</div>
+      <div class="cr-answer prose" id="crAnswer" hidden>${t.answer||''}</div>`;
+  } else if(t.type === 'spot'){
+    task = `<p class="cr-found" id="crFound" aria-live="polite">${W("cr.found", "{n} of {total} found", {n:'0', total:String((t.spots||[]).length)})}</p>
+      <div class="cr-notes" id="crNotes">${(t.spots||[]).map((p, j) => `<div class="cr-note" data-note="${j}" hidden><strong>${esc(p.label)}</strong><p>${esc(p.note)}</p></div>`).join('')}</div>
+      <div class="cr-answer prose" id="crAnswer" hidden>${t.done||''}</div>`;
+  } else if(t.type === 'sort'){
+    task = `<div class="cr-cards">${(t.cards||[]).map((c, j) => `<div class="cr-card" data-card="${j}"><p class="cr-card-t">${c.t}</p><p class="cr-card-m">${esc(c.m)}</p>
+        <div class="cr-bins" role="group" aria-label="${esc(t.prompt||'')}">${(t.bins||[]).map((b, q) => `<button type="button" class="cr-bin" data-bin="${q}">${esc(b)}</button>`).join('')}</div>
+        <p class="cr-card-r" hidden>${esc(c.note)}${(c.src||[]).map(id => `<sup class="cite"><a data-src="${esc(id)}">${esc(id)}</a></sup>`).join('')}</p></div>`).join('')}</div>
+      <p class="cr-found" id="crFound" aria-live="polite"></p>
+      <div class="cr-answer prose" id="crAnswer" hidden>${t.done||''}</div>`;
+  } else if(t.type === 'check'){
+    task = `<ul class="cr-check">${(t.items||[]).map((x, j) => `<li><label><input type="checkbox" data-check="${j}"${CR.s.checks.indexOf(j)>=0?' checked':''}><span>${esc(x)}</span></label></li>`).join('')}</ul>
+      <p class="cr-found" id="crFound" aria-live="polite"></p>`;
+  }
+  box.innerHTML = `<div class="sq-top"><span>${esc(l.part||'')} · ${W("cr.lesson", "Lesson {n} of {total}", {n:String(k+1), total:String(CR.lessons.length)})}</span><b id="crCount"></b></div>
+  <nav class="cr-nav" id="crNav" aria-label="${W("cr.lessons", "Lessons")}"></nav>
+  <div class="${l.image?'sq-grid':'cr-one'} cr-body" id="crLesson">
+    ${fig}
+    <div><h2 class="sq-q">${esc(l.title)}</h2><div class="prose cr-text">${l.body||''}</div>${lot}
+      ${t.prompt?`<h3 class="cr-q">${esc(t.prompt)}</h3>`:''}${t.help?`<p class="sq-help">${esc(t.help)}</p>`:''}
+      ${task}
+      ${l.try?`<div class="prose"><div class="callout"><strong>${W("cr.try", "Try it")}</strong>${esc(l.try)}</div></div>`:''}
+      ${(l.read||[]).length?`<p class="cr-read"><span>${W("cr.read", "Read more")}</span>${l.read.map(crLink).join('')}</p>`:''}
+      <ol class="sq-srcs" id="crSrcs"></ol>
+      <div class="sq-acts cr-acts">${k>0?`<button class="btn outline" type="button" id="crPrev">${W("cr.prev", "Previous lesson")}</button>`:''}<button class="btn green" type="button" id="crNext">${last ? W("cr.finish", "Finish the course") : W("cr.next", "Next lesson")}</button></div>
+    </div>
+  </div>`;
+  crNav();
+  const order = numberCitations($('crLesson'), []);
+  $('crSrcs').innerHTML = order.filter(id => SOURCES[id]).map(id => `<li>${SOURCES[id].url?`<a href="${esc(SOURCES[id].url)}" target="_blank" rel="noopener">${esc(SOURCES[id].title)}</a>`:esc(SOURCES[id].title)}. ${esc(SOURCES[id].pub)}.</li>`).join('');
+  if(!order.length) $('crSrcs').remove();
+  $('crNext').addEventListener('click', () => { if(t.type === 'check' || !t.type) crDone(l.id); CR.i++; crSave(); crDraw(); crTop(); });
+  const pv = $('crPrev'); if(pv) pv.addEventListener('click', () => { CR.i--; crSave(); crDraw(); crTop(); });
+  const reveal = () => { const a = $('crAnswer'); if(a) a.hidden = false; crDone(l.id); };
+  if(t.type === 'choice'){
+    box.querySelectorAll('[data-cr-opt]').forEach(b => b.addEventListener('click', () => {
+      const j = +b.dataset.crOpt, ok = !!(t.options[j]||[])[1];
+      if(!(l.id in CR.s.first)){ CR.s.first[l.id] = ok; crSave(); }
+      box.querySelectorAll('[data-cr-opt]').forEach(x => { const r = !!(t.options[+x.dataset.crOpt]||[])[1]; x.disabled = true; if(r){ x.classList.add('right'); x.insertAdjacentHTML('beforeend', `<span>${W("cr.right", "The answer")}</span>`); } else if(x === b) x.classList.add('wrong'); });
+      const f = $('crFrame'); if(f){ f.classList.add('whole'); const im = f.querySelector('img'); if(im && l.alt) im.alt = l.alt; }
+      reveal();
+    }));
+  } else if(t.type === 'spot'){
+    const seen = new Set();
+    box.querySelectorAll('[data-spot]').forEach(b => b.addEventListener('click', () => {
+      const j = +b.dataset.spot; seen.add(j); b.classList.add('seen');
+      box.querySelectorAll('[data-note]').forEach(nt => { nt.classList.toggle('on', +nt.dataset.note === j); if(+nt.dataset.note === j) nt.hidden = false; });
+      $('crFound').textContent = Wt("cr.found", "{n} of {total} found", {n:String(seen.size), total:String((t.spots||[]).length)});
+      if(seen.size >= (t.spots||[]).length) reveal();
+    }));
+  } else if(t.type === 'sort'){
+    let placed = 0, right = 0;
+    box.querySelectorAll('.cr-card').forEach(card => card.querySelectorAll('[data-bin]').forEach(b => b.addEventListener('click', () => {
+      const c = t.cards[+card.dataset.card], ok = +b.dataset.bin === c.bin;
+      card.querySelectorAll('[data-bin]').forEach(x => { x.disabled = true; if(+x.dataset.bin === c.bin) x.classList.add('right'); else if(x === b) x.classList.add('wrong'); });
+      card.classList.add(ok ? 'is-right' : 'is-wrong'); card.querySelector('.cr-card-r').hidden = false;
+      placed++; if(ok) right++;
+      $('crFound').textContent = placed < t.cards.length ? Wt("cr.sorted", "{n} of {total} sorted", {n:String(placed), total:String(t.cards.length)}) : Wt("cr.sorted-all", "You sorted {k} of {total} correctly.", {k:String(right), total:String(t.cards.length)});
+      if(placed >= t.cards.length){ if(!(l.id in CR.s.first)){ CR.s.first[l.id] = right === t.cards.length; crSave(); } reveal(); }
+    })));
+  } else if(t.type === 'check'){
+    const upd = () => { const n = CR.s.checks.length, all = (t.items||[]).length; $('crFound').textContent = n >= all ? Wt("cr.check-all", "All {n} ticked. That is the list. It cannot tell you whether to buy, only that you have asked the right questions.", {n:String(all)}) : Wt("cr.check-n", "{n} of {total} ticked", {n:String(n), total:String(all)}); if(n >= all) crDone(l.id); };
+    box.querySelectorAll('[data-check]').forEach(cb => cb.addEventListener('change', () => { const j = +cb.dataset.check; CR.s.checks = CR.s.checks.filter(x => x !== j); if(cb.checked) CR.s.checks.push(j); crSave(); upd(); }));
+    upd();
+  }
+}
+function crEnd(box){
+  const all = CR.lessons, done = all.filter(l => CR.s.done.indexOf(l.id) >= 0).length;
+  const asked = all.filter(l => l.id in CR.s.first), firstRight = asked.filter(l => CR.s.first[l.id]).length;
+  box.innerHTML = `<div class="sq-end"><p class="big">${done} / ${all.length}</p><h2>${done >= all.length ? W("cr.end-all", "Course finished. Take the looking with you.") : W("cr.end-some", "Some lessons are still open. You can go back to them at any time.")}</h2>
+    ${asked.length ? `<p>${W("cr.end-first", "You chose the right answer first time in {k} of {n} tasks.", {k:String(firstRight), n:String(asked.length)})}</p>` : ''}
+    <ol>${all.map((l, k) => `<li>${CR.s.done.indexOf(l.id)>=0?'Done':'Open'}: <a href="#learn" data-cr-go="${k}">${esc(l.title)}</a></li>`).join('')}</ol>
+    <p>${W("cr.end-next", "Practise on the quiz, or look up an artist's sales.")} <a class="vlink" href="#play">${W("cr.end-play", "Whose style is it?")}</a> · <a class="vlink" href="https://globalartmonitor.com/price-explorer/" target="_blank" rel="noopener">${W("cr.end-gam", "Price Explorer on Global Art Monitor")}</a></p>
+    <div class="sq-acts"><button class="btn outline" type="button" id="crAgain">${W("cr.again", "Start again")}</button></div></div>`;
+  box.querySelectorAll('[data-cr-go]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); CR.i = +a.dataset.crGo; crSave(); crDraw(); crTop(); }));
+  $('crAgain').addEventListener('click', () => { CR.s = { done: [], first: {}, checks: [] }; CR.i = 0; crSave(); crDraw(); crTop(); });
 }
 pages.standards = () => PAGES.pages.standards ? customPage('standards') : shell(pageHead('Editorial standards',[{t:'How we research'},{t:'and what we publish'}],'The rules every portfolio and article on World Art Review follows.') + `
   <div class="std"><div class="prose" style="max-width:44rem">
@@ -2958,6 +3141,7 @@ function render(){
   } else if(pages[h]){
     html = pages[h](); title = ({artists:'Artists A to Z', reviews:'Reviews', explained:'Art Explained', library:"Collector's Library", guides:'Exhibition Guides', standards:'How we research', research:'Research desk', search:'Search'}[h] || (h.charAt(0).toUpperCase()+h.slice(1))) + ' | World Art Review';
     if(h==='play') title = 'Whose Style Is It? An Art Quiz | World Art Review';
+    if(h==='learn') title = 'Learn to Look: A Short Course | World Art Review';
   }
   if(!html){ html = shell(pageHead(W("nf.eyebrow", "Not found"),[{t:W("nf.line1", "We could not")},{t:W("nf.line2", "find that page")}],'<a href="#home" style="color:var(--gold-text)">' + W("nf.home", "Return to the homepage") + '</a>.')); }
   main.innerHTML = html; menuSocial(); aoWire(); applyWords();
@@ -2973,6 +3157,7 @@ function render(){
   setupSpy();
   setupDock(dock, slug);
   if(h==='play') sqStart();
+  if(h==='learn') crStart();
   if(h!=='home') main.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => { sessionStorage.setItem('war-go', a.dataset.go); }));
   const go = sessionStorage.getItem('war-go'); if(h==='home' && go){ sessionStorage.removeItem('war-go'); setTimeout(()=>{ const el = $(go); if(el) scrollToEl(el, 24); }, 700); }
 }

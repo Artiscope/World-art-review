@@ -2995,6 +2995,48 @@
       "date": "consulted 26 November 2026",
       "kind": "Auction database",
       "url": "https://www.mutualart.com/artist-discovery"
+    },
+    "aic-vangogh-1887": {
+      "title": "Vincent van Gogh, Self-Portrait, 1887",
+      "pub": "Art Institute of Chicago",
+      "date": "read 30 November 2026",
+      "kind": "Museum collection page",
+      "url": "https://www.artic.edu/artworks/80607/self-portrait"
+    },
+    "sothebys-laughnow-345": {
+      "title": "Banksy, Laugh Now, lot 345, Contemporary Day Auction",
+      "pub": "Sotheby's",
+      "date": "16 October 2026",
+      "kind": "Auction lot page",
+      "url": "https://www.sothebys.com/en/buy/auction/2026/contemporary-day-auction-l26025/laugh-now"
+    },
+    "phillips-hockney-lemons": {
+      "title": "David Hockney, Lemons & Oranges, lot 116",
+      "pub": "Phillips, New York",
+      "date": "20 November 2026",
+      "kind": "Auction lot page",
+      "url": "https://www.phillips.com/detail/david-hockney/240520"
+    },
+    "phillips-hockney-guitar": {
+      "title": "David Hockney, The Blue Guitar, lot 104",
+      "pub": "Phillips, Editions & Works on Paper, New York",
+      "date": "22 to 24 October 2026",
+      "kind": "Auction lot page",
+      "url": "https://www.phillips.com/detail/david-hockney/240860"
+    },
+    "tan-sothebys-oct-2026": {
+      "title": "De Kooning sets record but still falls flat at muted Sotheby's Contemporary evening sale",
+      "pub": "The Art Newspaper (Vivienne Chow)",
+      "date": "16 October 2026",
+      "kind": "Auction report",
+      "url": "https://www.theartnewspaper.com/2026/10/16/de-kooning-sets-record-but-still-falls-flat-at-muted-sothebys-contemporary-evening-sale"
+    },
+    "tw-eine-179": {
+      "title": "Lot 179, Ben Eine, Scary (Movember Edition), 2019",
+      "pub": "Tate Ward Auctions",
+      "date": "Sale closed 29 October 2026",
+      "kind": "Auction lot page",
+      "url": "https://www.tateward.com/auction/lot/lot-179---ben-eine-british-1970--scary-movember-edition-2019/?lot=29416"
     }
   },
   "artists": [
@@ -13596,5 +13638,460 @@
       }
     ],
     "perGame": 5
+  },
+  "course": {
+    "title": "Looking and collecting",
+    "lessons": [
+      {
+        "id": "stand-back",
+        "part": "Looking",
+        "title": "Stand back, then step in",
+        "short": "Seeing the whole, then the marks that make it.",
+        "image": "images/vincent-van-gogh-self-portrait-1887.jpg",
+        "alt": "Vincent van Gogh's self-portrait of 1887: his head and shoulders in short strokes of orange, blue and green, with a red beard and a sideways look.",
+        "work": "Vincent van Gogh, Self-Portrait, 1887. Art Institute of Chicago",
+        "credit": "Public domain",
+        "creditHref": "https://www.artic.edu/artworks/80607/self-portrait",
+        "body": "<p>Start with the whole picture, before you read anything about it. Give it a few seconds. Where does your eye land first, and where does it go next?</p><p>Then look at the surface. This is Vincent van Gogh's <i>Self-Portrait</i> of 1887. It is small, 41 by 32.5 centimetres, painted in oil on artist's board rather than canvas.<sup class=\"cite\"><a data-src=\"aic-vangogh-1887\">[aic-vangogh-1887]</a></sup> The Art Institute of Chicago describes its densely dabbed brushwork, and links it to Van Gogh's response to the dot technique of Georges Seurat.<sup class=\"cite\"><a data-src=\"aic-vangogh-1887\">[aic-vangogh-1887]</a></sup></p>",
+        "task": {
+          "type": "spot",
+          "prompt": "Tap the three marked places on the picture.",
+          "help": "Each one shows a different part of the surface.",
+          "spots": [
+            {
+              "x": 14,
+              "y": 28,
+              "label": "The background",
+              "note": "Our reading: it is not one flat colour. Short dabs of blue, green and orange sit side by side, and around the head they seem to swirl."
+            },
+            {
+              "x": 50,
+              "y": 62,
+              "label": "The beard",
+              "note": "Our reading: separate strokes of orange, red and yellow follow the way the hair grows. Close up they are marks. From a few steps back they become a beard."
+            },
+            {
+              "x": 62,
+              "y": 88,
+              "label": "The jacket",
+              "note": "Our reading: the dabs here are darker reds and greens, laid in rows a little like woven cloth."
+            }
+          ],
+          "done": "<p>Van Gogh is known for bold colour and dramatic, impulsive brushwork.<sup class=\"cite\"><a data-src=\"wiki-vangogh\">[wiki-vangogh]</a></sup> The Kröller-Müller Museum's notes on one of his last paintings show how deliberate those marks were, with different areas built from different kinds of stroke.<sup class=\"cite\"><a data-src=\"kmm-chestnuts\">[kmm-chestnuts]</a></sup></p>"
+        },
+        "try": "In a gallery, pick an area about the size of your palm and count the separate marks in it. Then step back and see what they become.",
+        "read": [
+          [
+            "How to look at a painting in ten minutes",
+            "#a-how-to-look-at-a-painting"
+          ],
+          [
+            "Vincent van Gogh portfolio",
+            "#artist-vincent-van-gogh"
+          ]
+        ]
+      },
+      {
+        "id": "colour",
+        "part": "Looking",
+        "title": "Colour: look at the neighbours",
+        "short": "Why one colour seems stronger next to another.",
+        "image": "images/vincent-van-gogh-self-portrait-1887.jpg",
+        "alt": "Vincent van Gogh's self-portrait of 1887: his head and shoulders in short strokes of orange, blue and green, with a red beard and a sideways look.",
+        "work": "Vincent van Gogh, Self-Portrait, 1887. Art Institute of Chicago",
+        "credit": "Public domain",
+        "creditHref": "https://www.artic.edu/artworks/80607/self-portrait",
+        "focus": "50% 52%",
+        "zoom": 1.8,
+        "body": "<p>Naming colours tells you little. Looking at which colours sit next to each other tells you more, because each one changes how its neighbour looks. A painting can be built from only three or four colours and still feel full.</p><p>Stay with the same self-portrait, a little closer in.</p>",
+        "task": {
+          "type": "choice",
+          "prompt": "Why does the orange beard look so strong?",
+          "options": [
+            [
+              "It sits against blue and green",
+              true
+            ],
+            [
+              "It is the only bright colour in the picture",
+              false
+            ],
+            [
+              "It has a black outline around it",
+              false
+            ]
+          ],
+          "answer": "<p>Our reading: the beard is surrounded by cool blues and greens, in the background and the shadow of the face, and the warm orange seems to come forward against them. It is not the only bright colour, since small orange dabs are scattered through the background too, and there is no black outline. Van Gogh is known for this kind of bold colour.<sup class=\"cite\"><a data-src=\"wiki-vangogh\">[wiki-vangogh]</a></sup></p>"
+        },
+        "try": "Find the brightest point in a picture and the darkest. Then look at what sits right next to each.",
+        "read": [
+          [
+            "A short glossary of paint",
+            "#a-glossary-of-paint"
+          ]
+        ]
+      },
+      {
+        "id": "materials",
+        "part": "Looking",
+        "title": "What is it made of?",
+        "short": "Materials and method, before meaning.",
+        "image": "images/vhils-berlin-chausseestrasse.jpg",
+        "alt": "A large portrait of a man in a cap, made by chipping away the pale plaster of a tall brown city wall to show the darker layers beneath.",
+        "work": "Vhils, wall portrait of Joe Hatchiban, Chausseestraße, Berlin, 2011",
+        "credit": "Photo: OTFW, Berlin, CC BY-SA 3.0, via Wikimedia Commons",
+        "creditHref": "https://commons.wikimedia.org/wiki/File:Wandbild_Chausseestr_36_(Mitte)_Joe_Hatchiban-Alexandre_Farto-2011.jpg",
+        "body": "<p>Before asking what a work means, ask how it was made. The method is often the clearest sign of who made it, and it is something you can check with your own eyes.</p>",
+        "task": {
+          "type": "choice",
+          "prompt": "How was this face made?",
+          "options": [
+            [
+              "Painted with a brush on white paint",
+              false
+            ],
+            [
+              "Cut into the wall, so older layers show through",
+              true
+            ],
+            [
+              "Printed and pasted on as a poster",
+              false
+            ]
+          ],
+          "answer": "<p>It is carved. Vhils's own site describes his method as subtraction: cutting, drilling, etching or blasting into a surface rather than adding to it.<sup class=\"cite\"><a data-src=\"vhils-about\">[vhils-about]</a></sup></p><p>Our reading: the dark lines are the brick and older plaster showing through where the white surface was chipped away. That is why the edges look broken rather than brushed.</p><p>The same question works indoors. El Anatsui's large hangings are made from the aluminium caps of liquor bottles, joined with copper wire.<sup class=\"cite\"><a data-src=\"wiki-anatsui\">[wiki-anatsui]</a></sup><sup class=\"cite\"><a data-src=\"sothebys-g6\">[sothebys-g6]</a></sup> Before it was art, each piece closed a bottle.</p>"
+        },
+        "try": "List every material you can see in a work, then ask what would change if the artist had used something else.",
+        "read": [
+          [
+            "How a Vhils wall portrait is made",
+            "#a-explained-vhils-carved-portraits"
+          ],
+          [
+            "Mixed-media art: materials, meaning and conservation",
+            "#a-mixed-media"
+          ]
+        ],
+        "altBefore": "A large portrait of a man in a cap on a tall brown city wall in Berlin."
+      },
+      {
+        "id": "condition",
+        "part": "Looking",
+        "title": "Condition: what time does to a work",
+        "short": "What to look for, and what to ask for.",
+        "body": "<p>A screen shows you an image. It cannot show you the object. Paper yellows, glues fail, colours fade in sunlight and a work made of several materials can age unevenly, one part changing while another stays fresh.</p><p>So when you look at a work you might buy, look at its state as well as its picture: the edges, the corners, the back, any shine or dullness that does not match the rest, and anything that looks repaired.</p>",
+        "task": {
+          "type": "choice",
+          "prompt": "A seller sends one bright, front-on photo of a painting. What do you ask for next?",
+          "options": [
+            [
+              "Nothing. A good photo shows everything",
+              false
+            ],
+            [
+              "A photo from the side in raking light, one of the back, and a condition report",
+              true
+            ],
+            [
+              "A second photo, taken in brighter light",
+              false
+            ]
+          ],
+          "answer": "<p>Light from the side, called raking light, shows the surface: brush ridges, cracks, dents and flat patches where paint has been retouched. The back shows labels, stamps, old repairs and how the work is fixed to its frame. Auction houses will usually send a condition report if you ask. Treat it as a starting point and, for a costly work, ask a conservator.</p>"
+        },
+        "try": "Photograph the front, the back, the signature and any labels of every work you own, and keep the pictures with its paperwork.",
+        "read": [
+          [
+            "Original, limited edition or open print?",
+            "#a-original-vs-print"
+          ],
+          [
+            "Provenance, authentication and condition (Global Art Monitor)",
+            "https://globalartmonitor.com/research/provenance-authentication-and-condition/"
+          ]
+        ]
+      },
+      {
+        "id": "editions",
+        "part": "Before you buy",
+        "title": "One of a kind, or one of many?",
+        "short": "Sorting unique works from editions, using real lots.",
+        "body": "<p>The same artist can make a painting, a numbered print and a sculpture in an edition. They are different kinds of object, and they sell at very different prices. All six lots below are real, described as the auction house described them.</p>",
+        "task": {
+          "type": "sort",
+          "prompt": "Sort each lot: one of a kind, or one of an edition?",
+          "bins": [
+            "One of a kind",
+            "Edition"
+          ],
+          "cards": [
+            {
+              "t": "David Hockney, <i>Lemons & Oranges</i>, about 1986",
+              "m": "Oil on canvas, 30.5 by 61 cm. Phillips, New York, 20 November 2026.",
+              "bin": 0,
+              "note": "A painting. There is only one.",
+              "src": [
+                "phillips-hockney-lemons"
+              ]
+            },
+            {
+              "t": "David Hockney, <i>Summer Road Near Kilham</i>, 2008",
+              "m": "Inkjet-printed computer drawing on paper, numbered 6/25. Phillips, New York, 20 November 2026.",
+              "bin": 1,
+              "note": "Number six from an edition of 25.",
+              "src": [
+                "phillips-hockney-kilham"
+              ]
+            },
+            {
+              "t": "David Hockney, <i>The Blue Guitar</i>, 1976 to 1977",
+              "m": "Set of 20 etchings and aquatints, artist's proof set XVI/XXXV. Phillips, New York, October 2026.",
+              "bin": 1,
+              "note": "An artist's proof set. The main edition was 200, so this is one of many.",
+              "src": [
+                "phillips-hockney-guitar"
+              ]
+            },
+            {
+              "t": "KAWS, <i>COMPANION (ORIGINALFAKE)</i>, 2011",
+              "m": "Fibreglass and paint, 245 by 104 by 66 cm. Christie's, London, June 2026.",
+              "bin": 1,
+              "note": "A sculpture can be an edition too. This was number three from an edition of three, plus two artist's proofs.",
+              "src": [
+                "christies-companion"
+              ]
+            },
+            {
+              "t": "Ben Eine, <i>Tenderloin A-Z Sandstone (Unique)</i>, 2013",
+              "m": "Screenprint in colours, numbered 1/1. Tate Ward, October 2026.",
+              "bin": 0,
+              "note": "A print can be unique. Numbered 1/1, there is only one.",
+              "src": [
+                "tw-eine-178"
+              ]
+            },
+            {
+              "t": "Ben Eine, <i>Scary (Movember Edition)</i>, 2019",
+              "m": "Screenprint in colours, marked AP. Tate Ward, October 2026.",
+              "bin": 1,
+              "note": "An artist's proof. The regular edition was 100.",
+              "src": [
+                "tw-eine-179"
+              ]
+            }
+          ],
+          "done": "<p>Now the prices. The three Hockney lots sold within five weeks of each other at Phillips in New York: the painting for $645,000, the numbered inkjet print for $180,600 and the set of etchings for $51,600.<sup class=\"cite\"><a data-src=\"phillips-hockney-lemons\">[phillips-hockney-lemons]</a></sup><sup class=\"cite\"><a data-src=\"phillips-hockney-kilham\">[phillips-hockney-kilham]</a></sup><sup class=\"cite\"><a data-src=\"phillips-hockney-guitar\">[phillips-hockney-guitar]</a></sup> These are the \"sold for\" figures Phillips published. The lot pages do not say on the page whether they include the buyer's premium.</p><p>Same artist, but the painting fetched more than twelve times the price of the etchings. They are different things, and should only be compared with their own kind: paintings with paintings of a similar size and period, prints with prints from editions of a similar size.</p>"
+        },
+        "try": "Before you look at any price, write down what the object is: unique or edition, and if an edition, how many exist.",
+        "read": [
+          [
+            "Original, limited edition or open print?",
+            "#a-original-vs-print"
+          ],
+          [
+            "How prints are made",
+            "#a-how-prints-are-made"
+          ],
+          [
+            "Unique works, prints and editions (Global Art Monitor)",
+            "https://globalartmonitor.com/research/unique-works-prints-and-editions/"
+          ]
+        ]
+      },
+      {
+        "id": "hammer",
+        "part": "Before you buy",
+        "title": "Hammer, premium and estimate",
+        "short": "Three numbers that are easy to mix up.",
+        "body": "<p>An auction result usually involves three figures. The <strong>estimate</strong> is the range the auction house publishes before the sale. The <strong>hammer price</strong> is the winning bid when the hammer falls. The <strong>buyer's premium</strong> is the auction house's charge, added on top of the hammer. The price you see in a headline is often the hammer plus the premium.</p>",
+        "lot": {
+          "house": "Sotheby's, London",
+          "date": "15 October 2026",
+          "title": "Gerhard Richter, <i>Abstraktes Bild</i>, 1992",
+          "rows": [
+            [
+              "Low estimate",
+              "£6m"
+            ],
+            [
+              "Hammer price",
+              "£5.4m"
+            ],
+            [
+              "With fees",
+              "£6.7m"
+            ]
+          ],
+          "src": [
+            "tan-sothebys-oct-2026"
+          ]
+        },
+        "task": {
+          "type": "choice",
+          "prompt": "Did this painting sell within its estimate?",
+          "options": [
+            [
+              "Yes. £6.7m is above the £6m low estimate",
+              false
+            ],
+            [
+              "No. The hammer, £5.4m, was below the low estimate",
+              true
+            ],
+            [
+              "There is no way to tell",
+              false
+            ]
+          ],
+          "answer": "<p>The Art Newspaper reported that it sold for £5.4m, or £6.7m with fees, slightly below the presale low estimate of £6m. It also set out the rule that matters here: sale prices include fees, presale estimates do not.<sup class=\"cite\"><a data-src=\"tan-sothebys-oct-2026\">[tan-sothebys-oct-2026]</a></sup></p><p>So compare the estimate with the hammer price. Comparing it with the price with fees makes a result look stronger than it was.</p><p>One more thing to look for: some lots have a buyer promised before the sale. Sotheby's marked Yayoi Kusama's <i>No. 3P.B.</i>, estimated at $10m to $15m in New York in November 2026, as guaranteed property with irrevocable bids.<sup class=\"cite\"><a data-src=\"sothebys-kusama-3pb\">[sothebys-kusama-3pb]</a></sup> A sale like that is real, but it is not proof of open bidding in the room.</p>"
+        },
+        "try": "When you read an auction price, find out which of the three numbers it is before you compare it with anything.",
+        "read": [
+          [
+            "The buyer's premium, explained (Global Art Monitor)",
+            "https://globalartmonitor.com/research/buyers-premium-explained/"
+          ],
+          [
+            "How an art auction works (Global Art Monitor)",
+            "https://globalartmonitor.com/research/how-an-art-auction-works/"
+          ],
+          [
+            "Guarantees, irrevocable bids and catalogue symbols (Global Art Monitor)",
+            "https://globalartmonitor.com/research/guarantees-irrevocable-bids-and-catalogue-symbols/"
+          ]
+        ]
+      },
+      {
+        "id": "one-result",
+        "part": "Before you buy",
+        "title": "One result is not a trend",
+        "short": "Why a single low or high price says little.",
+        "body": "<p>Two Ben Eine screenprints were sold in the same online sale at Tate Ward, which closed on 29 October 2026.</p>",
+        "lot": {
+          "house": "Tate Ward, online",
+          "date": "Closed 29 October 2026",
+          "title": "Ben Eine, two screenprints",
+          "rows": [
+            [
+              "<i>Tenderloin A-Z Sandstone (Unique)</i>, numbered 1/1. Estimate £400 to £600",
+              "Sold for £500"
+            ],
+            [
+              "<i>Scary (Movember Edition)</i>, artist's proof, edition of 100. Estimate £100 to £150",
+              "Sold for £62"
+            ]
+          ],
+          "note": "Both prices include the buyer's premium, as the lot pages state.",
+          "src": [
+            "tw-eine-178",
+            "tw-eine-179"
+          ]
+        },
+        "task": {
+          "type": "choice",
+          "prompt": "The proof of Scary sold well under its estimate. What does that tell you?",
+          "options": [
+            [
+              "Ben Eine's prices are falling",
+              false
+            ],
+            [
+              "Very little on its own. It is one proof from an edition of 100, in one online sale",
+              true
+            ],
+            [
+              "A Ben Eine print is worth about £62",
+              false
+            ]
+          ],
+          "answer": "<p>One result shows what one buyer paid for one object on one day. The unique print in the same sale sold within its estimate.<sup class=\"cite\"><a data-src=\"tw-eine-178\">[tw-eine-178]</a></sup><sup class=\"cite\"><a data-src=\"tw-eine-179\">[tw-eine-179]</a></sup> Neither result alone says where the artist's market is heading.</p><p>To read a market, look for many results for similar works over a long period, and for the lots that did not sell, which many results pages leave out.</p>"
+        },
+        "try": "Before drawing any conclusion, count how many comparable results you have. If it is one or two, you do not yet have a pattern.",
+        "read": [
+          [
+            "Why one record sale does not establish market value (Global Art Monitor)",
+            "https://globalartmonitor.com/research/why-one-record-sale-does-not-establish-market-value/"
+          ],
+          [
+            "Ben Eine auction results (Global Art Monitor)",
+            "https://globalartmonitor.com/artists/ben-eine/"
+          ]
+        ]
+      },
+      {
+        "id": "paperwork",
+        "part": "Before you buy",
+        "title": "Paperwork: provenance and certificates",
+        "short": "The history that travels with a work.",
+        "body": "<p>Provenance is the record of who has owned a work since it left the artist's studio. A certificate of authenticity is a document saying a work is genuine. Both are only as good as whoever issued them.</p><p>Some artists control authentication themselves. Banksy's works are certified by Pest Control, the artist's own authentication body. Each recent Banksy auction lot we checked was sold with a Pest Control certificate.<sup class=\"cite\"><a data-src=\"bonhams-laughnow\">[bonhams-laughnow]</a></sup><sup class=\"cite\"><a data-src=\"bonhams-angel\">[bonhams-angel]</a></sup><sup class=\"cite\"><a data-src=\"phillips-keepout\">[phillips-keepout]</a></sup> Sotheby's, for example, offered <i>Laugh Now</i>, a 2002 painting in spray paint on acrylic, with one in October 2026.<sup class=\"cite\"><a data-src=\"sothebys-laughnow-345\">[sothebys-laughnow-345]</a></sup></p>",
+        "task": {
+          "type": "choice",
+          "prompt": "You are offered a Banksy canvas with a certificate from a private art expert. What do you check first?",
+          "options": [
+            [
+              "Whether the frame looks old",
+              false
+            ],
+            [
+              "Whether Pest Control has certified it",
+              true
+            ],
+            [
+              "How well known the expert is",
+              false
+            ]
+          ],
+          "answer": "<p>Where an artist runs their own authentication, that is the first place to ask, and a certificate from anyone else is worth little on its own. For a living artist, the simplest confirmation is the artist or their gallery saying in writing that the work is theirs.</p><p>Keep the invoice, the certificate, any exhibition labels and photographs of the work together. A clear record makes a work easier to insure and easier to sell.</p>"
+        },
+        "try": "Ask who issued a certificate, and whether that person or body ever saw the work.",
+        "read": [
+          [
+            "Provenance and certificates, explained",
+            "#a-provenance-certificates"
+          ],
+          [
+            "How to research an emerging artist",
+            "#a-research-emerging-artist"
+          ]
+        ]
+      },
+      {
+        "id": "money",
+        "part": "Before you buy",
+        "title": "Art and money",
+        "short": "What prices can and cannot tell you.",
+        "body": "<p>Many people ask whether art is a good investment. This course cannot answer that for you, and nobody can promise it. What follows is general education, not financial advice.</p><ul><li><strong>Prices can fall.</strong> A past sale does not predict a future one, and an estimate is an opinion, not a valuation.</li><li><strong>Buying and selling cost money.</strong> At auction the buyer pays a premium on top of the hammer price, and the seller usually pays a commission too. A work has to be resold for well over what you paid just to break even.</li><li><strong>Some art is hard to sell.</strong> An artist with a handful of auction results may have few buyers when you want one.</li><li><strong>Compare like with like.</strong> A signed print is not a guide to the price of a painting, and a small work is not a guide to a large one.</li><li><strong>Look for many results, not one.</strong> One or two sales are not a trend.</li></ul><p>The most reliable return from a work of art is living with it. Buy what you want to look at, at a price you are comfortable paying, and keep the paperwork.</p>",
+        "task": {
+          "type": "check",
+          "prompt": "Your checklist before buying",
+          "help": "Tick each one as you go. Your ticks stay on this device only.",
+          "items": [
+            "I have looked at the work in person, or seen photos of the back and in raking light",
+            "I know whether it is unique or an edition, and how many exist",
+            "I have asked for a condition report",
+            "I know who issued the certificate, and I have the invoice",
+            "I have found several results for similar works, not just one",
+            "I know which figure each price is: hammer, with premium, or an estimate",
+            "I know the full cost, including premium, tax and framing",
+            "I would be happy to own it even if its price fell"
+          ]
+        },
+        "try": "Use the Price Explorer on Global Art Monitor to see every sale we have recorded for an artist, with the hammer and premium kept apart.",
+        "read": [
+          [
+            "Price Explorer (Global Art Monitor)",
+            "https://globalartmonitor.com/price-explorer/"
+          ],
+          [
+            "What an auction result tells collectors (Global Art Monitor)",
+            "https://globalartmonitor.com/research/what-an-auction-result-tells-collectors/"
+          ],
+          [
+            "Understanding liquidity (Global Art Monitor)",
+            "https://globalartmonitor.com/research/understanding-liquidity-in-emerging-contemporary-art/"
+          ]
+        ]
+      }
+    ]
   }
 }
