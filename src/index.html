@@ -1132,6 +1132,45 @@ h1,h2,h3,h4,.h2,.phead h1{font-weight:500;letter-spacing:-.015em}
 
 /* Small add-ons follow the site's type */
 .ao-share,.ao-top,.ao-progress.pct,.ao-privacy{font-family:var(--sans)}
+
+/* ---------- An open page, 30 November 2026 (afternoon) ----------
+   The owner asked for all five sites to be uniform, with no square boxes. Cards and panels lose
+   their fill and sit on the page, held apart by space. The gold line under the opening goes.
+   The main action is a rounded aubergine lozenge; other actions stay underlined words. Captions
+   sit under their pictures instead of in boxes over them. Form fields are soft rounded wells.
+   Paintings keep their straight frames and wall labels, as in a gallery. */
+.hero{border-bottom:0}
+footer.on-green{border-top:0}
+.btn{border-radius:999px;padding:.95rem 1.7rem .85rem}
+.glass,.glass.latest{background:none;padding:0}
+.feat .card{background:none;padding:0}
+.feat .card .letter{border-radius:50%;background:var(--paper-deep)}
+.mcard,.mcard:hover{background:none;padding:0;min-height:0;box-shadow:none;translate:none}
+.method .grid,.mcards{column-gap:3rem}
+.tiles a.noimg,.tiles a.noimg:hover{background:none;padding:0}
+.ae .cap,.ae .cap.g,.ae .cap.b{position:static;background:none;padding:.8rem 0 0;-webkit-backdrop-filter:none;backdrop-filter:none}
+.ae .cards a:nth-child(2){margin-bottom:0}
+.ae .cards a{min-width:0}
+.ae .grid>*{min-width:0}
+.ae .cap .d{white-space:normal;overflow:visible}
+.latest .plate.thumb,.ae .sqimg{border-radius:50%;overflow:hidden}
+#sub input,#sub textarea,.mailform input,.mailform textarea,.pal-input input{border-radius:999px;padding-left:1.2rem;padding-right:1.2rem}
+#sub textarea,.mailform textarea{border-radius:1.25rem}
+/* Portfolios and articles: the facts, sources and further reading sit on the page */
+.glance,.sources,.rs{background:none;padding:0}
+.prose .callout{background:none;padding:.25rem 0 .25rem 1.5rem;border-left:3px solid var(--gold)}
+.next{gap:2rem 2.5rem}
+.next a,.next a.dark{background:none;padding:0}
+.next a:hover{transform:none}
+.next a:hover .t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+/* The A to Z: letters, the chosen one underlined */
+.chip,.chip:hover{background:none;border-color:transparent;min-width:1.6rem;padding:0 .35rem}
+.chip:hover{color:var(--aubergine)}
+.chip[aria-pressed="true"]{background:none;border-color:transparent;color:var(--aubergine-ink);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:.35em}
+/* The style quiz: answers are rounded, like the buttons */
+.sq-choice{border-radius:999px;padding-left:1.5rem;padding-right:1.5rem}
+.dock{border-radius:999px;padding:.35rem .6rem}
+.dock button{border-radius:999px}
 </style>
 </head>
 <body>

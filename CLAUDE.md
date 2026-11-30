@@ -85,9 +85,15 @@ Digital Home without touching code:
   captions, giant background words, drop caps or numbered rows and cards.
   The styles are in the "Set like a gallery guide" block at the end of
   the <style> in `src/index.html`.
-- Sharp square boxes, no rounded corners, small text, no theme
-  switcher, no spaced capital labels. Eyebrows are sentence case with a
-  small square.
+- An open page (owner's request, 30 November 2026, so all five sites
+  match): no square boxes or filled cards. Cards, panels and captions sit
+  on the page, held apart by space; no gold line under the opening. The
+  main action is a rounded lozenge, other actions are underlined words,
+  the A to Z letters are plain (the chosen one underlined in gold), and
+  form fields are soft rounded wells. Paintings keep their straight
+  frames and wall labels. The styles are in the "An open page" block at
+  the end of the <style> in `src/index.html`. Small text, no theme
+  switcher, no spaced capital labels.
 - Motion already in the site stays as it is.
 
 ## Voice
