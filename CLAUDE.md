@@ -85,9 +85,13 @@ Digital Home without touching code:
   captions, giant background words, drop caps or numbered rows and cards.
   The styles are in the "Set like a gallery guide" block at the end of
   the <style> in `src/index.html`.
-- Sharp square boxes, no rounded corners, small text, no theme
-  switcher, no spaced capital labels. Eyebrows are sentence case with a
-  small square.
+- Curved corners (owner's request, 30 November 2026, the same on all five
+  sites): boxes stay, never square. Cards, panels and the facts and sources
+  boxes have 18px corners, pictures, frames, wall labels and small blocks
+  12px, and buttons, A to Z letters, quiz answers and form fields are fully
+  rounded. No gold line under the opening. The styles are in the "Curved,
+  clean finish" block at the end of the <style> in `src/index.html`. Small
+  text, no theme switcher, no spaced capital labels.
 - Motion already in the site stays as it is.
 
 ## Voice
