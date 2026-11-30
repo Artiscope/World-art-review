@@ -2,6 +2,12 @@
 
 A record of what the website agent did on each run, newest first.
 
+## Monday 30 November 2026 (new logo)
+Published: nothing yet.
+Drafts waiting: New logo, the collector's stamp, an oval seal with a Roman W, in the menu bar, menu, opening screen, footer, browser tab icon and brand files.
+Checked: the logo at desktop and phone width, in the dark footer and at 16 pixels.
+Needs you: your yes on the draft.
+
 ## Friday 27 November 2026 (style quiz rotation)
 Published: nothing yet.
 Drafts waiting: Whose style is it? now rotates. Each game draws 5 rounds, unseen works first, and one new round (Faith XLVII, Cologne mural). https://github.com/Artiscope/World-art-review/pull/41

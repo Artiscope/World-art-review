@@ -75,9 +75,11 @@ Digital Home without touching code:
   deep aubergine #2A1A28 for the figures band and footer, aubergine #4A2C46
   buttons, gold #C9A24B for hairlines and badges (dark text only), dark gold
   #6E5317 for gold text. Text is charcoal #1D1D1B.
-- Logo mark (26 November 2026): aubergine #4A2C46 tile with warm white
-  #FBFAF7 lines, on the site, the favicon and `brand/mark-aubergine.svg`.
-  In the dark footer it is a lilac mist tile with aubergine lines.
+- Logo mark (30 November 2026, "the collector's stamp"): an aubergine
+  #4A2C46 oval seal with a thin warm white #FBFAF7 ring and a Roman W, after
+  the marks collectors stamp on prints and drawings. It is on the site, the
+  favicon and `brand/mark-aubergine.svg`. In the dark footer it is a lilac
+  mist seal with aubergine lines.
 - Typefaces (30 November 2026): Spectral for headlines and reading text,
   Albert Sans for labels, menus, buttons and small text. Castoro is kept
   only for the name beside the logo. Labels and headline words are
