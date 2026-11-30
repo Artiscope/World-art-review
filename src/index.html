@@ -762,7 +762,7 @@ sup.cite.more::before{content:",";color:var(--muted)}
 .nb-section h3{font-size:calc(1.2rem * var(--h-scale, 1));margin-bottom:.75rem}
 .saved-item{display:flex;gap:.9rem;align-items:center;background:var(--card);padding:.75rem;margin-bottom:.6rem;transition:opacity .3s,transform .3s}
 .saved-item.gone,.nb-note.gone{opacity:0;transform:translateX(2rem)}
-.saved-item .sw{flex:0 0 3.5rem;height:3.5rem}
+.saved-item .sw{flex:0 0 3.5rem;height:3.5rem;position:relative;overflow:hidden;border-radius:12px}
 .saved-item a{flex:1;min-width:0;display:flex;flex-direction:column;gap:.2rem}
 .saved-item .tt{font-family:var(--display);font-size:calc(1rem * var(--h-scale, 1));line-height:1.25}
 .nb-note{background:var(--card);padding:.9rem 1rem;margin-bottom:.6rem;display:flex;flex-direction:column;gap:.4rem;transition:opacity .3s,transform .3s}
@@ -1159,6 +1159,7 @@ footer.on-green{border-top:0}
 header .hdr .right .hsearch,.hdr .right button.hsearch{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .8rem;margin:0 -.35rem 0 -.8rem}
 @media (max-width:639px){header .hdr .right .hsearch,.hdr .right button.hsearch{padding:.4rem .15rem;margin:0}}
 .hdr .right .wordbtn:focus-visible{outline-width:2px;outline-offset:2px}
+.saved-item,.nb-note{border-radius:12px}
 </style>
 </head>
 <body>
