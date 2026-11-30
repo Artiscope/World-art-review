@@ -1155,6 +1155,10 @@ footer.on-green{border-top:0}
 .dock{padding:.35rem .6rem}
 #sub input,.mailform input,.pal-input input{border-radius:999px;padding-left:1.2rem;padding-right:1.2rem}
 #sub textarea,.mailform textarea{border-radius:18px;padding-left:1.2rem;padding-right:1.2rem}
+/* Header Search: a little room between the glass and the word, and round the focus ring */
+header .hdr .right .hsearch,.hdr .right button.hsearch{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .8rem;margin:0 -.35rem 0 -.8rem}
+@media (max-width:639px){header .hdr .right .hsearch,.hdr .right button.hsearch{padding:.4rem .15rem;margin:0}}
+.hdr .right .wordbtn:focus-visible{outline-width:2px;outline-offset:2px}
 </style>
 </head>
 <body>
