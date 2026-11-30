@@ -78,8 +78,13 @@ Digital Home without touching code:
 - Logo mark (26 November 2026): aubergine #4A2C46 tile with warm white
   #FBFAF7 lines, on the site, the favicon and `brand/mark-aubergine.svg`.
   In the dark footer it is a lilac mist tile with aubergine lines.
-- Typefaces: Castoro for the name and headlines, Literata for reading
-  text, Libre Franklin for small text and buttons.
+- Typefaces (30 November 2026): Spectral for headlines and reading text,
+  Albert Sans for labels, menus, buttons and small text. Castoro is kept
+  only for the name beside the logo. Labels and headline words are
+  upright, never italic. No tilted frames, drop shadows, frosted
+  captions, giant background words, drop caps or numbered rows and cards.
+  The styles are in the "Set like a gallery guide" block at the end of
+  the <style> in `src/index.html`.
 - Sharp square boxes, no rounded corners, small text, no theme
   switcher, no spaced capital labels. Eyebrows are sentence case with a
   small square.
