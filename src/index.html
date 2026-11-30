@@ -1904,7 +1904,7 @@ function headerHTML(dark){
   return `<header class="hdr${dark?' dark':' on-green'}">
     ${L ? `<div class="hside">${nav}${L}</div>` : nav}
     ${C ? `<div class="hmid">${centre}${C}</div>` : centre}
-    <div class="right">${headLogos('R')}<button type="button" class="wordbtn hdrword hsearch" data-search title="${W("menu.search", "Search")} (/)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>${W("menu.search", "Search")}</span></button><button type="button" class="wordbtn hdrword" data-sub>${W("menu.subscribe", "Subscribe")}</button><button type="button" class="wordbtn hdrword menubtn" data-menu aria-label="${W("sr.open-menu", "Open menu")}">${W("menu.open", "Menu")}</button></div>
+    <div class="right">${headLogos('R')}<button type="button" class="wordbtn hdrword hsearch" data-search aria-label="${W("menu.search", "Search")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>${W("menu.search", "Search")}</span></button><button type="button" class="wordbtn hdrword" data-sub>${W("menu.subscribe", "Subscribe")}</button><button type="button" class="wordbtn hdrword menubtn" data-menu aria-label="${W("sr.open-menu", "Open menu")}">${W("menu.open", "Menu")}</button></div>
   </header>`;
 }
 
