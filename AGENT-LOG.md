@@ -2,6 +2,12 @@
 
 A record of what the website agent did on each run, newest first.
 
+## Monday 30 November 2026 (looking and collecting course)
+Published: nothing yet.
+Drafts waiting: Learn to look, then to buy, a short course at /learn/ in nine lessons with small tasks. Linked from the menu, footer, home page list, Art Explained and Collector's Library. PR link to follow.
+Checked: Art Institute of Chicago page for Van Gogh's Self-Portrait (1887); Phillips lot pages for three Hockney lots; Tate Ward lots 178 and 179 (Ben Eine); Christie's KAWS COMPANION lot; Sotheby's Laugh Now (lot 345) and Kusama No. 3P.B. (lot 110) pages; The Art Newspaper on Sotheby's London, 15 October 2026 (Richter).
+Needs you: say publish when happy.
+
 ## Friday 27 November 2026 (style quiz rotation)
 Published: nothing yet.
 Drafts waiting: Whose style is it? now rotates. Each game draws 5 rounds, unseen works first, and one new round (Faith XLVII, Cologne mural). https://github.com/Artiscope/World-art-review/pull/41

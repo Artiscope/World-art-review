@@ -155,6 +155,7 @@ def main():
         "const ARTICLES = " + js(articles) + ";",
         "const GUIDES = " + js(data["guides"]) + ";",
         "const QUIZ = " + js(data.get("quiz") or {"rounds": []}) + ";",
+        "const COURSE = " + js(data.get("course") or {"lessons": []}) + ";",
         "const PAGES = " + js(pages) + ";",
         "let SOCIAL = " + js(theme_social(os.path.join(ROOT, "content", "theme.json"))) + ";",
     ])
@@ -228,6 +229,7 @@ def depth_line(depth):
 LIST_PAGES = {
     "artists": "Artists A to Z", "reviews": "Reviews", "explained": "Art Explained",
     "library": "Collector's Library", "guides": "Exhibition Guides", "play": "Whose Style Is It? An Art Quiz",
+    "learn": "Learn to Look: A Short Course",
     "standards": "How we research", "research": "Research desk", "search": "Search",
 }
 # kept out of search results: a working list and an empty search page
@@ -331,6 +333,39 @@ def static_article(x, live_artists, sources, url):
     for key in x.get("sources") or []:
         if key not in order:
             order.append(key)
+    out.append(source_list(order, sources))
+    out.append("</article>")
+    return "\n".join(out)
+
+
+def static_course(course, sources, url):
+    """The course as plain reading copy: each lesson with its question and the answer."""
+    order = []
+    out = ['<article class="war-static">', "<h1>Learn to look: a short course</h1>",
+           "<p>Nine short lessons on how to look at a work of art, then how to read auction prices, editions and paperwork before buying. General education, not financial advice.</p>"]
+    for x in course.get("lessons") or []:
+        t = x.get("task") or {}
+        out.append("<h2>%s</h2>" % esc(x.get("title")))
+        out.append(cited(x.get("body"), order))
+        lot = x.get("lot")
+        if lot:
+            out.append("<p>%s. %s, %s.</p>" % (lot.get("title"), esc(lot.get("house")), esc(lot.get("date"))))
+            out.append("<ul>%s</ul>" % "".join("<li>%s: %s</li>" % (a, b) for a, b in lot.get("rows") or []))
+            for k in lot.get("src") or []:
+                if k not in order:
+                    order.append(k)
+        if t.get("prompt"):
+            out.append("<p><strong>%s</strong></p>" % esc(t["prompt"]))
+        for sp in t.get("spots") or []:
+            out.append("<p>%s. %s</p>" % (esc(sp.get("label")), esc(sp.get("note"))))
+        for cd in t.get("cards") or []:
+            out.append("<p>%s. %s %s</p>" % (cd.get("t"), esc(cd.get("m")), esc(cd.get("note"))))
+            for k in cd.get("src") or []:
+                if k not in order:
+                    order.append(k)
+        if t.get("items"):
+            out.append("<ul>%s</ul>" % "".join("<li>%s</li>" % esc(i) for i in t["items"]))
+        out.append(cited(t.get("answer") or t.get("done") or "", order))
     out.append(source_list(order, sources))
     out.append("</article>")
     return "\n".join(out)
@@ -442,7 +477,9 @@ def write_search_pages(out_dir, page, artists, articles, pages, data=None):
             desc = "The rules every portfolio and article on World Art Review follows: sources, labels and corrections."
         if key == "play":
             desc = "A quick game: look at a close detail of a work and pick the artist who made it."
-        ld = ld_json({"@context": "https://schema.org", "@type": "CollectionPage" if key not in ("play", "standards") else "WebPage",
+        if key == "learn":
+            desc = "A short course in nine lessons: how to look at a work of art, then how to read auction prices, editions and paperwork before you buy."
+        ld = ld_json({"@context": "https://schema.org", "@type": "CollectionPage" if key not in ("play", "standards", "learn") else "WebPage",
                       "name": name, "url": url + key + "/", "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": url},
                       "publisher": publisher})
         links = []
@@ -453,8 +490,10 @@ def write_search_pages(out_dir, page, artists, articles, pages, data=None):
         elif key == "guides":
             links = [(g["url"], g.get("title") or "", ", ".join(v for v in (g.get("venue"), g.get("dates")) if v))
                      for g in (site_data.get("guides") or []) if isinstance(g.get("url"), str) and g["url"].startswith("http")]
-        write("", key, key, title_for(name), desc or name, ld, None, "website", key not in NOINDEX,
-              static=static_list(name, desc, links) if links else "")
+        static = static_list(name, desc, links) if links else ""
+        if key == "learn" and site_data.get("course"):
+            static = static_course(site_data["course"], sources, url)
+        write("", key, key, title_for(name), desc or name, ld, None, "website", key not in NOINDEX, static=static)
     for key, pg in (pages.get("pages") or {}).items():
         if key in ("home",) or key in LIST_PAGES or not re.fullmatch(r"[a-z0-9-]+", key):
             continue
@@ -487,6 +526,8 @@ def write_search_pages(out_dir, page, artists, articles, pages, data=None):
         if items:
             lines += ["", "## " + heading, ""]
             lines += ["- [%s](%sarticles/%s/): %s" % (x.get("title"), url, x["slug"], plain(x.get("dek") or "", 300)) for x in items]
+    if site_data.get("course"):
+        lines += ["", "## Short course", "", "- [Learn to look: a short course](%slearn/): nine lessons on looking at art, then reading auction prices, editions and paperwork before buying." % url]
     with open(os.path.join(out_dir, "llms.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     return len(addresses) - 1
