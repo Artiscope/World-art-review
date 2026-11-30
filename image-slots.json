@@ -89,7 +89,7 @@
       "id": "artist-zen-xander",
       "group": "Artist main images",
       "label": "Zen Xander",
-      "filled": false
+      "filled": true
     },
     {
       "id": "artist-banksy",
@@ -239,7 +239,7 @@
       "id": "artist-eko-nugroho",
       "group": "Artist main images",
       "label": "Eko Nugroho",
-      "filled": false
+      "filled": true
     },
     {
       "id": "artist-faith-xlvii",
@@ -251,7 +251,7 @@
       "id": "artist-beatriz-milhazes",
       "group": "Artist main images",
       "label": "Beatriz Milhazes",
-      "filled": false
+      "filled": true
     },
     {
       "id": "article-new-portfolios-november-2026",
@@ -317,7 +317,7 @@
       "id": "artist-rene-matic",
       "group": "Artist main images",
       "label": "Rene Matić",
-      "filled": false
+      "filled": true
     },
     {
       "id": "work-rene-matic-as-opposed-to-the-truth",
@@ -341,7 +341,7 @@
       "id": "artist-raven-halfmoon",
       "group": "Artist main images",
       "label": "Raven Halfmoon",
-      "filled": false
+      "filled": true
     },
     {
       "id": "work-raven-halfmoon-caddo-woman-warrior",
@@ -365,7 +365,7 @@
       "id": "artist-ana-segovia",
       "group": "Artist main images",
       "label": "Ana Segovia",
-      "filled": false
+      "filled": true
     },
     {
       "id": "work-ana-segovia-through-mario-s-perspective",
@@ -413,7 +413,7 @@
       "id": "artist-jes-fan",
       "group": "Artist main images",
       "label": "Jes Fan",
-      "filled": false
+      "filled": true
     },
     {
       "id": "work-jes-fan-form-begets-function",
@@ -833,7 +833,7 @@
       "id": "artist-daniel-arsham",
       "group": "Artist main images",
       "label": "Daniel Arsham",
-      "filled": false
+      "filled": true
     },
     {
       "id": "work-daniel-arsham-falling-clock",
@@ -911,7 +911,7 @@
       "id": "artist-zao-wou-ki",
       "group": "Artist main images",
       "label": "Zao Wou-Ki",
-      "filled": false
+      "filled": true
     },
     {
       "id": "work-zao-wou-ki-paysage-dans-la-lune",
@@ -1079,6 +1079,30 @@
       "id": "artist-philip-colbert",
       "group": "Artist main images",
       "label": "Philip Colbert",
+      "filled": true
+    },
+    {
+      "id": "artist-los-talgia",
+      "group": "Artist main images",
+      "label": "Los-Talgia",
+      "filled": true
+    },
+    {
+      "id": "artist-frank-canvas",
+      "group": "Artist main images",
+      "label": "Frank Canvas",
+      "filled": true
+    },
+    {
+      "id": "artist-robi-walters",
+      "group": "Artist main images",
+      "label": "Robi Walters",
+      "filled": true
+    },
+    {
+      "id": "artist-amanza-smith",
+      "group": "Artist main images",
+      "label": "Amanza Smith",
       "filled": true
     }
   ]

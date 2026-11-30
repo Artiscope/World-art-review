@@ -3474,8 +3474,8 @@
       "name": "Zen Xander",
       "letter": "X",
       "published": true,
-      "image": null,
-      "alt": "",
+      "image": "images/zen-xander-monkey-banana.jpg",
+      "alt": "A painting by Zen Xander: a monkey in black and white holding up a yellow banana with a nutrition label, on a bright blue ground.",
       "ghostWords": [
         "A lion",
         "in a",
@@ -3488,7 +3488,7 @@
       "heroTone": "#8E7A55",
       "summary": "A name with two published descriptions: an anonymous street artist, in one review, and a small group of painters, illustrators, designers and writers, on its own website. The paintings put animals in human situations.",
       "dek": "Zen Xander's pictures are quick jokes: a cheetah on a scooter, a lion in a virtual reality headset eating salad. Who makes them is less clear.",
-      "heroCredit": "",
+      "heroCredit": "Image supplied",
       "checked": "25 November 2026",
       "glance": [
         [
@@ -4271,8 +4271,8 @@
       "name": "Beatriz Milhazes",
       "letter": "M",
       "published": true,
-      "image": null,
-      "alt": "",
+      "image": "images/beatriz-milhazes.jpg",
+      "alt": "Beatriz Milhazes, with curly hair and gold earrings, resting her chin on her hand at a table crowded with jars of paintbrushes.",
       "ghostWords": [
         "Painted",
         "on plastic,",
@@ -4285,7 +4285,7 @@
       "heroTone": "#2E6B5E",
       "summary": "A Brazilian painter who builds dense, layered pictures of flowers, circles and stripes by transferring paint from plastic sheets.",
       "dek": "Beatriz Milhazes does not paint straight onto the canvas. She paints shapes on plastic, lets them dry and presses them on, so the finished surface is flat, layered and slightly worn.",
-      "heroCredit": "",
+      "heroCredit": "Photo supplied",
       "checked": "23 November 2026",
       "glance": [
         [
@@ -5467,8 +5467,8 @@
       "name": "Eko Nugroho",
       "letter": "N",
       "published": true,
-      "image": null,
-      "alt": "",
+      "image": "images/eko-nugroho.jpg",
+      "alt": "Eko Nugroho, arms folded, in glasses and a black T-shirt, standing among black and white wall drawings of masked figures, one with the words Covering History to Destroy the Future.",
       "ghostWords": [
         "Masks,",
         "thread",
@@ -5481,7 +5481,7 @@
       "heroTone": "#8A3E5C",
       "summary": "An Indonesian artist whose masked, comic-book figures move from walls into paintings, embroidery and batik.",
       "dek": "Eko Nugroho draws masked hybrid figures in a bold comic style and makes them in paint, thread and batik, often working with communities around Yogyakarta.",
-      "heroCredit": "",
+      "heroCredit": "Photo supplied",
       "checked": "23 November 2026",
       "glance": [
         [
@@ -6219,9 +6219,9 @@
     },
     {
       "published": true,
-      "image": "",
-      "alt": "",
-      "heroCredit": "",
+      "image": "images/rene-matic.jpg",
+      "alt": "Rene Matić sitting on a chair with one knee raised, holding a camera, beside a white chest of drawers.",
+      "heroCredit": "Photo supplied",
       "checked": "25 November 2026",
       "slug": "rene-matic",
       "name": "Rene Matić",
@@ -6438,9 +6438,9 @@
     },
     {
       "published": true,
-      "image": "",
-      "alt": "",
-      "heroCredit": "",
+      "image": "images/raven-halfmoon.jpg",
+      "alt": "Raven Halfmoon, in black with tinted glasses, standing in a gallery beside a large cream clay head covered in red painted words.",
+      "heroCredit": "Photo supplied",
       "checked": "25 November 2026",
       "slug": "raven-halfmoon",
       "name": "Raven Halfmoon",
@@ -6621,9 +6621,9 @@
     },
     {
       "published": true,
-      "image": "",
-      "alt": "",
-      "heroCredit": "",
+      "image": "images/ana-segovia.jpg",
+      "alt": "Ana Segovia, in a denim shirt, leaning on a white wall beside a large painting of a figure's legs in fringed blue trousers and brown boots against green.",
+      "heroCredit": "Photo supplied",
       "checked": "25 November 2026",
       "slug": "ana-segovia",
       "name": "Ana Segovia",
@@ -6989,9 +6989,9 @@
     },
     {
       "published": true,
-      "image": "",
-      "alt": "",
-      "heroCredit": "",
+      "image": "images/jes-fan.jpg",
+      "alt": "Jes Fan, dressed in black, standing among pale, bone-like sculptures on stands in a white gallery.",
+      "heroCredit": "Photo supplied",
       "checked": "25 November 2026",
       "slug": "jes-fan",
       "name": "Jes Fan",
@@ -8957,8 +8957,8 @@
       "name": "Los-Talgia",
       "letter": "L",
       "published": true,
-      "image": null,
-      "alt": "",
+      "image": "images/los-talgia-logo.jpg",
+      "alt": "The Los-Talgia logo: the name in white letters across a target of black, blue, red and yellow rings.",
       "ghostWords": [
         "Consoles,",
         "cassettes,",
@@ -8971,7 +8971,7 @@
       "heroTone": "#6C3483",
       "summary": "An anonymous collective whose hand-finished objects borrow the colours, plastics and packaging of past decades: game consoles, video sleeves, cassette labels and discontinued snacks.",
       "dek": "Los-Talgia does not give names. Grove Gallery, which sells the work, describes a small group of artists from different generations working under one name.",
-      "heroCredit": "",
+      "heroCredit": "Image supplied",
       "checked": "25 November 2026",
       "glance": [
         [
@@ -9060,8 +9060,8 @@
       "name": "Frank Canvas",
       "letter": "C",
       "published": true,
-      "image": null,
-      "alt": "",
+      "image": "images/frank-canvas.jpg",
+      "alt": "A figure in an animal mask and dark suit sits beside a tall Frank Canvas work that reads Q. What do you do? A. Whatever it takes.",
       "ghostWords": [
         "One",
         "line,",
@@ -9074,7 +9074,7 @@
       "heroTone": "#D4AC0D",
       "summary": "A London-based artist working under an alias, whose satirical pictures pair a bold image with a one-line title, sold mostly as signed limited edition prints.",
       "dek": "Frank Canvas makes pictures that work like captions. Almost everything published about him comes from the gallery that sells the work or from a press release.",
-      "heroCredit": "",
+      "heroCredit": "Photo supplied",
       "checked": "25 November 2026",
       "glance": [
         [
@@ -9167,8 +9167,8 @@
       "name": "Robi Walters",
       "letter": "W",
       "published": true,
-      "image": null,
-      "alt": "",
+      "image": "images/robi-walters.jpg",
+      "alt": "Robi Walters, in a dark suit, leaning on a white wall beside a round, many-coloured work in a white frame.",
       "ghostWords": [
         "Petals",
         "from",
@@ -9181,7 +9181,7 @@
       "heroTone": "#A93226",
       "summary": "A London artist who cuts petals from broken vinyl records, flyers and packaging and layers them into lotus-like collages, and who has made a painting a day since 2011.",
       "dek": "Robi Walters works from what others throw away. Two bodies of work run side by side: slow, exact collages and quick daily paintings.",
-      "heroCredit": "",
+      "heroCredit": "Photo supplied",
       "checked": "25 November 2026",
       "glance": [
         [
@@ -9339,8 +9339,8 @@
       "name": "Amanza Smith",
       "letter": "S",
       "published": true,
-      "image": null,
-      "alt": "",
+      "image": "images/amanza-smith.jpg",
+      "alt": "Amanza Smith in a long black gown and gloves, standing in a gallery beside one of her large, brightly coloured mixed media canvases.",
       "ghostWords": [
         "Robots,",
         "circuits,",
@@ -9353,7 +9353,7 @@
       "heroTone": "#117A65",
       "summary": "An American artist, known to television audiences from Selling Sunset, who began painting during a long stay in hospital. Her mixed media canvases mix robotic figures, circuitry and graffiti-like marks.",
       "dek": "Amanza Smith came to painting with a public name. The fair test is whether the canvases hold up once you stop thinking about who made them.",
-      "heroCredit": "",
+      "heroCredit": "Photo supplied",
       "checked": "25 November 2026",
       "glance": [
         [
@@ -10292,7 +10292,10 @@
         "Founding year of Snarkitecture: sources give dates from 2005 to 2008",
         "Public collections that hold his work",
         "Photograph of the artist with a free licence (none found as of 26 November 2026)"
-      ]
+      ],
+      "image": "images/daniel-arsham.jpg",
+      "alt": "Daniel Arsham, in a cap and pale clothes, sitting on a stepladder in front of a large grey-green painting of classical figures in a cave, with a white statue below.",
+      "heroCredit": "Photo supplied"
     },
     {
       "published": true,
@@ -10858,7 +10861,10 @@
         "Year he took French citizenship (1964 is often given; not yet confirmed)",
         "Exact date of the 2018 Hong Kong sale",
         "Photograph of the artist with a free licence"
-      ]
+      ],
+      "image": "images/zao-wou-ki.jpg",
+      "alt": "Zao Wou-Ki, an older man with white hair in a blue cardigan, arms folded, in front of a large red and violet abstract painting.",
+      "heroCredit": "Photo supplied"
     },
     {
       "published": true,
