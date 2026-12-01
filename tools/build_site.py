@@ -390,6 +390,28 @@ def with_static(page, html):
     return page.replace("</head>", HIDE_STATIC + "</head>", 1)
 
 
+NUM_WORDS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS_WORDS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"]
+
+
+def in_words(n):
+    if n < 20:
+        return NUM_WORDS[n]
+    if n < 100:
+        return TENS_WORDS[n // 10] + ("-" + NUM_WORDS[n % 10] if n % 10 else "")
+    if n < 1000:
+        return NUM_WORDS[n // 100] + " hundred" + (" and " + in_words(n % 100) if n % 100 else "")
+    return str(n)
+
+
+def with_counts(text, artists):
+    """"{artists}" in a list introduction becomes the number of published artists in words, as on the page."""
+    def fill(m):
+        w = in_words(artists)
+        return w[0].upper() + w[1:] if re.search(r"(^|[.!?]\s+)$", text[:m.start()]) else w
+    return re.sub(r"\{artists\}", fill, text)
+
+
 def az_letter(a):
     """The A to Z initial: "letter" if given, else the first letter of the last word of the name."""
     words = (a.get("name") or "").split()
@@ -497,7 +519,7 @@ def write_search_pages(out_dir, page, artists, articles, pages, data=None):
 
     lists = pages.get("lists") or {}
     for key, name in LIST_PAGES.items():
-        desc = plain((lists.get(key) or {}).get("intro") or "")
+        desc = with_counts(plain((lists.get(key) or {}).get("intro") or ""), len(live_artists))
         if key == "standards":
             desc = "The rules every portfolio and article on World Art Review follows: sources, labels and corrections."
         if key == "play":
