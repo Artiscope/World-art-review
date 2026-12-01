@@ -4,7 +4,7 @@ A record of what the website agent did on each run, newest first.
 
 ## Tuesday 1 December 2026 (seven of the world's top-selling artists)
 Published: nothing yet.
-Drafts waiting: portfolios for Gustav Klimt, Roy Lichtenstein, René Magritte, Claude Monet, Henri Matisse, Marc Chagall and Mark Rothko, the seven of Artprice's 2025 top ten by auction sales who had no portfolio here (draft/2026-12-01-top-ten-artists, PR link below).
+Drafts waiting: portfolios for Gustav Klimt, Roy Lichtenstein, René Magritte, Claude Monet, Henri Matisse, Marc Chagall and Mark Rothko, the seven of Artprice's 2025 top ten by auction sales who had no portfolio here (draft/2026-12-01-top-ten-artists, https://github.com/Artiscope/World-art-review/pull/57).
 Checked: Artprice, The Art Market in 2025 (PDF); Belvedere pages on Klimt; Whitney and Smithsonian American Art Museum on Lichtenstein; Jordan Schnitzer Museum guide and MoMA catalogue preview on Magritte; the Met and Musée des impressionnismes Giverny on Monet; MoMA and the National Gallery of Art on Matisse; Britannica and MoMA on Chagall; the Whitney on Rothko; MutualArt sale records for one 2026 result each.
 Needs you: say publish when happy. No photos yet for the seven; sizes of most works are marked "To confirm".
 
