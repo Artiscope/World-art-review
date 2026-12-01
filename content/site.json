@@ -12077,6 +12077,8 @@
     },
     {
       "published": true,
+      "image": "images/gustav-klimt-1914.jpg",
+      "alt": "Gustav Klimt in 1914, a bearded man with receding hair in a long, loose painter's smock, seated with one arm resting on his knee. Sepia photograph.",
       "checked": "1 December 2026",
       "slug": "gustav-klimt",
       "name": "Gustav Klimt",
@@ -12093,6 +12095,7 @@
       "heroTone": "#8A6D2E",
       "summary": "The Viennese painter who co-founded the Secession and pressed real gold leaf into his canvases.",
       "dek": "Gustav Klimt led Vienna's break with the academy in 1897, then spent his best years making pictures where skin, pattern and gold run into one another. In 2025 he sold more at auction than any other artist, almost all of it on one night.",
+      "heroCredit": "Photo: Josef Anton Trčka, 1914, public domain",
       "glance": [
         [
           "Born",
@@ -12250,6 +12253,8 @@
     },
     {
       "published": true,
+      "image": "images/roy-lichtenstein-1969.jpg",
+      "alt": "Roy Lichtenstein in 1969, a man with dark slicked hair in a maroon roll-neck jumper, smiling slightly, with part of one of his brightly coloured paintings behind him.",
       "checked": "1 December 2026",
       "slug": "roy-lichtenstein",
       "name": "Roy Lichtenstein",
@@ -12266,6 +12271,7 @@
       "heroTone": "#C8302E",
       "summary": "The New York Pop painter who copied the look of cheap comic-strip printing by hand, dot by dot.",
       "dek": "From 1961 Roy Lichtenstein painted panels lifted from comics and adverts, complete with the printed dots, thick black lines and flat colour. It looks mechanical. Every picture was made by hand.",
+      "heroCredit": "Photo: Bernard Gotfryd, 1969, Library of Congress, public domain",
       "glance": [
         [
           "Born",
@@ -12422,6 +12428,8 @@
     },
     {
       "published": true,
+      "image": "images/rene-magritte-1961.jpg",
+      "alt": "René Magritte in 1961, a grey-haired man in a dark suit and spotted tie, holding a small booklet, standing in front of framed paintings on a wall. Black and white photograph.",
       "checked": "1 December 2026",
       "slug": "rene-magritte",
       "name": "René Magritte",
@@ -12437,6 +12445,7 @@
       "heroTone": "#3E5A7A",
       "summary": "The Belgian Surrealist who painted ordinary things very plainly and then put them where they could not be.",
       "dek": "René Magritte's pictures are painted in a flat, careful, almost schoolroom manner. That is what makes them strange: a bowler hat, a sky or an apple, shown with total calm in an impossible place.",
+      "heroCredit": "Photo: unknown photographer, 1961, Musée Carnavalet, CC0",
       "glance": [
         [
           "Born",
@@ -12592,6 +12601,8 @@
     },
     {
       "published": true,
+      "image": "images/claude-monet-nadar-1899.jpg",
+      "alt": "Claude Monet in 1899, a man with a long full white beard and short hair, in a dark jacket, looking straight at the camera. Black and white portrait.",
       "checked": "1 December 2026",
       "slug": "claude-monet",
       "name": "Claude Monet",
@@ -12609,6 +12620,7 @@
       "heroTone": "#5E8A7A",
       "summary": "The French painter whose Impression, Sunrise gave Impressionism its name, and who spent his last decades painting his own water garden.",
       "dek": "Claude Monet painted outdoors, fast, to catch how light changed. In the 1890s he went further, painting the same haystack or cathedral front again and again through the day. At Giverny he built the pond he would paint for thirty years.",
+      "heroCredit": "Photo: Nadar, 1899, public domain",
       "glance": [
         [
           "Born",
@@ -12774,6 +12786,8 @@
     },
     {
       "published": true,
+      "image": "images/henri-matisse-coburn-1913.jpg",
+      "alt": "Henri Matisse in 1913, a bearded man in a pale painting coat, holding a palette and brushes beside a wooden ladder, with a large canvas behind him. Black and white photograph.",
       "checked": "1 December 2026",
       "slug": "henri-matisse",
       "name": "Henri Matisse",
@@ -12789,6 +12803,7 @@
       "heroTone": "#2E6BA8",
       "summary": "The French painter of bold, flat colour who, late in life, cut his pictures out of painted paper.",
       "dek": "Henri Matisse came to painting late, as a law clerk recovering from illness. Within fifteen years critics were calling him a wild beast for his colour. In his seventies, too ill to stand at the easel, he began drawing with scissors.",
+      "heroCredit": "Photo: Alvin Langdon Coburn, 1913, public domain",
       "glance": [
         [
           "Born",
@@ -12953,6 +12968,8 @@
     },
     {
       "published": true,
+      "image": "images/marc-chagall-choumoff.jpg",
+      "alt": "Marc Chagall in the 1920s, a young man with thick curly hair, wearing a striped scarf over a dark jacket, looking up past the camera. Black and white portrait.",
       "checked": "1 December 2026",
       "slug": "marc-chagall",
       "name": "Marc Chagall",
@@ -12971,6 +12988,7 @@
       "heroTone": "#3A4E9C",
       "summary": "The painter, printmaker and designer from Vitebsk who built his pictures from memory and feeling rather than logic.",
       "dek": "Marc Chagall grew up in a Hasidic Jewish community near Vitebsk and arrived in Paris in 1910. His pictures float: lovers, animals and houses drift where memory puts them. He also made stained glass, stage designs and a vast number of prints.",
+      "heroCredit": "Photo: Pierre Choumoff, 1920s, public domain",
       "glance": [
         [
           "Born",
@@ -13119,6 +13137,8 @@
     },
     {
       "published": true,
+      "image": "images/mark-rothko-kanaga-1949.jpg",
+      "alt": "Mark Rothko around 1949, a balding man in round glasses and a striped shirt, sitting back and holding a cigarette. Black and white photograph.",
       "checked": "1 December 2026",
       "slug": "mark-rothko",
       "name": "Mark Rothko",
@@ -13135,6 +13155,7 @@
       "heroTone": "#8A2E2E",
       "summary": "The American painter, born in present-day Latvia, whose soft-edged bands of colour came to stand for Color Field painting.",
       "dek": "Mark Rothko began with myths and Surrealist forms. By the late 1940s he had dropped the subject altogether: two or three soft blocks of colour, one above another, painted in thin layers so they seem to glow. He wanted them to carry the biggest feelings.",
+      "heroCredit": "Photo: Consuelo Kanaga, about 1949, Brooklyn Museum, no known copyright restrictions",
       "glance": [
         [
           "Born",
