@@ -1104,6 +1104,18 @@
       "group": "Artist main images",
       "label": "Amanza Smith",
       "filled": true
+    },
+    {
+      "id": "artist-tyeb-mehta",
+      "group": "Artist main images",
+      "label": "Tyeb Mehta",
+      "filled": false
+    },
+    {
+      "id": "article-explained-tyeb-mehta-diagonal",
+      "group": "Articles: Art explained",
+      "label": "Tyeb Mehta's diagonal, explained",
+      "filled": false
     }
   ]
 }

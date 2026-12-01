@@ -3191,6 +3191,83 @@
       "date": "read 1 December 2026",
       "kind": "Auction database",
       "url": "https://www.mutualart.com/Artwork/No--15--Two-Greens-and-Red-Stripe-/32BD86D9D53282A4147BAB7AB35A4DD9"
+    },
+    "wiki-tyeb": {
+      "title": "Tyeb Mehta",
+      "pub": "Wikipedia",
+      "date": "2026",
+      "kind": "Encyclopedia entry",
+      "url": "https://en.wikipedia.org/wiki/Tyeb_Mehta"
+    },
+    "dag-tyeb": {
+      "title": "Tyeb Mehta, artist biography",
+      "pub": "DAG",
+      "date": "read 1 December 2026",
+      "kind": "Gallery artist page",
+      "url": "https://dagworld.com/tyebmehta.html"
+    },
+    "aap-tyeb": {
+      "title": "Tyeb Mehta, 1925 to 2009",
+      "pub": "ArtAsiaPacific",
+      "date": "2009",
+      "kind": "Obituary",
+      "url": "https://artasiapacific.com/news/tyeb-mehta-1925-2009"
+    },
+    "national-tyeb": {
+      "title": "Artist of emerging India",
+      "pub": "The National",
+      "date": "July 2009",
+      "kind": "Obituary",
+      "url": "https://www.thenationalnews.com/uae/artist-of-emerging-india-1.544199"
+    },
+    "jstor-tyeb": {
+      "title": "The lasting power of Tyeb Mehta's art",
+      "pub": "JSTOR Daily",
+      "date": "4 June 2026",
+      "kind": "Article",
+      "url": "https://daily.jstor.org/the-lasting-power-of-tyeb-mehtas-art/"
+    },
+    "saffronart-tyeb": {
+      "title": "Tyeb Mehta, artist page and past auctions",
+      "pub": "Saffronart",
+      "date": "read 1 December 2026",
+      "kind": "Auction house artist page",
+      "url": "https://www.saffronart.com/artists/tyeb-mehta"
+    },
+    "saffronart-face": {
+      "title": "Tyeb Mehta, The Face, Saffronart Winter Live Auction, 10 December 2025, lot 17",
+      "pub": "Saffronart",
+      "date": "read 1 December 2026",
+      "kind": "Auction lot page",
+      "url": "https://www.saffronart.com/auctions/postwork.aspx?l=52918"
+    },
+    "christies-gesture": {
+      "title": "Tyeb Mehta, Gesture, Christie's New York, 25 March 2026, lot 321",
+      "pub": "Christie's",
+      "date": "read 1 December 2026",
+      "kind": "Auction lot page",
+      "url": "https://www.christies.com.cn/en/lot/lot-6575883"
+    },
+    "volte-rickshaw": {
+      "title": "Tyeb Mehta, Rickshaw Puller, inaugural sale, 11 October 2026",
+      "pub": "Volte Una",
+      "date": "read 1 December 2026",
+      "kind": "Auction sale page",
+      "url": "https://volte.auction/"
+    },
+    "saffronart-pr-2025": {
+      "title": "Press release on the 25th anniversary sale, April 2025",
+      "pub": "Saffronart",
+      "date": "April 2025",
+      "kind": "Auction house press release",
+      "url": "https://s3.amazonaws.com/media.saffronart.com/staticimages/pdf/An_all_time_global_record_20250411_035343.pdf"
+    },
+    "pib-padma-tyeb": {
+      "title": "President A.P.J. Abdul Kalam presenting the Padma Bhushan to Tyeb Mehta, 5 April 2007",
+      "pub": "Press Information Bureau, via Wikimedia Commons",
+      "date": "5 April 2007",
+      "kind": "Government photograph record",
+      "url": "https://commons.wikimedia.org/wiki/File:The_President,_Dr._A.P.J._Abdul_Kalam_presenting_Padma_Bhushan_to_Shri_Tyeb_Mehta,_at_an_Investiture-II_Ceremony_at_Rashtrapati_Bhavan_in_New_Delhi_on_April_05,_2007.jpg"
     }
   },
   "artists": [
@@ -13203,6 +13280,249 @@
         "Mediums and sizes of the Whitney works from the catalogue records",
         "Place of death and the Rothko Chapel, with a source"
       ]
+    },
+    {
+      "slug": "tyeb-mehta",
+      "name": "Tyeb Mehta",
+      "letter": "M",
+      "published": true,
+      "ghostWords": [
+        "One line",
+        "across",
+        "the canvas.",
+        "Diagonal"
+      ],
+      "tag": "Painting",
+      "place": "Kapadvanj, Bombay, London, New York and Santiniketan",
+      "tone": "#2F4A7A",
+      "heroTone": "#2F4A7A",
+      "summary": "An Indian painter who cut his canvases in two with a single diagonal line and painted falling figures, bound bulls and the goddess Kali in flat, strong colour.",
+      "dek": "Tyeb Mehta painted slowly and destroyed much of what he made. His pictures return again and again to a handful of subjects: a man falling, a bull tied for slaughter, a rickshaw puller, Kali and the buffalo demon Mahishasura.",
+      "checked": "1 December 2026",
+      "glance": [
+        [
+          "Born",
+          "Kapadvanj, Gujarat, India, 1925",
+          [
+            "wiki-tyeb",
+            "dag-tyeb"
+          ]
+        ],
+        [
+          "Died",
+          "Mumbai, 2 July 2009",
+          [
+            "wiki-tyeb",
+            "aap-tyeb"
+          ]
+        ],
+        [
+          "Trained",
+          "Sir J.J. School of Art, Bombay, diploma 1952",
+          [
+            "saffronart-tyeb",
+            "dag-tyeb"
+          ]
+        ],
+        [
+          "Group",
+          "Associate of the Progressive Artists' Group circle, Bombay",
+          [
+            "dag-tyeb"
+          ]
+        ],
+        [
+          "Known for",
+          "The Diagonal paintings, from 1969",
+          [
+            "wiki-tyeb",
+            "dag-tyeb"
+          ]
+        ],
+        [
+          "Honours",
+          "Kalidas Samman 1988, Padma Bhushan 2007",
+          [
+            "wiki-tyeb",
+            "saffronart-tyeb"
+          ]
+        ]
+      ],
+      "sections": [
+        {
+          "id": "bio",
+          "title": "Who was Tyeb Mehta?",
+          "html": "<p>Mehta was born in 1925 in Kapadvanj, Gujarat, and grew up in a Dawoodi Bohra family near Crawford Market in Bombay.<sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup> He worked as a film editor before he studied painting at the Sir J.J. School of Art, where he took his diploma in 1952.<sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"saffronart-tyeb\">[saffronart-tyeb]</a></sup> Through S.H. Raza he came to know the Progressive Artists' Group, the circle of Husain, Souza and Raza.<sup class=\"cite\"><a data-src=\"dag-tyeb\">[dag-tyeb]</a></sup></p><p>He lived in London from 1959 to 1964 and spent a year in New York on a Rockefeller fellowship. Wikipedia dates the fellowship to 1968, while DAG gives 1965.<sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"dag-tyeb\">[dag-tyeb]</a></sup> He died in Mumbai on 2 July 2009.<sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"aap-tyeb\">[aap-tyeb]</a></sup></p>"
+        },
+        {
+          "id": "style",
+          "title": "Style and technique",
+          "html": "<p>The paintings of the 1950s and early 1960s are dark and thickly painted, with figures that look slumped or pinned down. Saffronart and ArtAsiaPacific both point to Francis Bacon as an influence in these years.<sup class=\"cite\"><a data-src=\"saffronart-tyeb\">[saffronart-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"aap-tyeb\">[aap-tyeb]</a></sup> <i>The Face</i> of 1961, a seated man and a lying woman in muted colour and heavy paint, is a good example.<sup class=\"cite\"><a data-src=\"saffronart-face\">[saffronart-face]</a></sup></p><p>After New York the paint goes flat and the colours strong. In 1969 he painted his first Diagonal: a single line from corner to corner that splits the picture and the figures in it. DAG and Wikipedia say it began when he flung a streak of paint across a canvas.<sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"dag-tyeb\">[dag-tyeb]</a></sup> In <i>Gesture</i> of 1977 the line has become a set of thin strokes that lock into bodies painted in coral, lavender and white.<sup class=\"cite\"><a data-src=\"christies-gesture\">[christies-gesture]</a></sup> From the mid-1980s he worked mostly in acrylic.<sup class=\"cite\"><a data-src=\"volte-rickshaw\">[volte-rickshaw]</a></sup></p><h3>How to read one</h3><p>Find the diagonal first, then see what it cuts through. Our reading: the line is less a design device than a wound, splitting a body or a scene so that the two halves never quite fit back together. Many writers link his broken and falling figures to the killing he saw in Bombay in 1947.<sup class=\"cite\"><a data-src=\"jstor-tyeb\">[jstor-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup></p>"
+        },
+        {
+          "id": "life",
+          "title": "Life and career",
+          "html": "<p>In 1947, during the riots in Bombay, he saw a man stoned to death by a crowd, and later drew it.<sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup> In London he showed at Gallery One and at Bear Lane Gallery in Oxford, which gave him a show in 1962.<sup class=\"cite\"><a data-src=\"dag-tyeb\">[dag-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"saffronart-face\">[saffronart-face]</a></sup> In 1968 he won a gold medal at the first Triennale in New Delhi, and in 1970 he made <i>Koodal</i>, a short film shot in the Bandra slaughterhouse, which won a Filmfare Critics Award.<sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"dag-tyeb\">[dag-tyeb]</a></sup></p><p>After a heart attack he spent time as artist in residence at Santiniketan in the mid-1980s. The <i>Santiniketan Triptych</i>, about 4.5 metres wide and showing the Santhal Charak festival, is now in the National Gallery of Modern Art, New Delhi.<sup class=\"cite\"><a data-src=\"aap-tyeb\">[aap-tyeb]</a></sup> He received the Kalidas Samman in 1988 and the Padma Bhushan in 2007.<sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"pib-padma-tyeb\">[pib-padma-tyeb]</a></sup> His dealer Arun Vadehra said Mehta destroyed seven or eight paintings for every one he let go.<sup class=\"cite\"><a data-src=\"national-tyeb\">[national-tyeb]</a></sup></p>"
+        },
+        {
+          "id": "words",
+          "title": "In their own words",
+          "html": "<blockquote>There was no Indian modern tradition to turn to. One had to create from nowhere.<cite>Tyeb Mehta, New York Times interview, 2006, quoted by ArtAsiaPacific<sup class=\"cite\"><a data-src=\"aap-tyeb\">[aap-tyeb]</a></sup></cite></blockquote><blockquote>I paint of my times, but I am not of this time.<cite>Tyeb Mehta, Times of India, 2009, quoted by The National<sup class=\"cite\"><a data-src=\"national-tyeb\">[national-tyeb]</a></sup></cite></blockquote>"
+        },
+        {
+          "id": "explore",
+          "title": "Explore more",
+          "html": "<p>Portfolios on this site that connect with this one.</p><ul><li><a href=\"#artist-s-h-raza\">S.H. Raza</a>: the friend who brought him into the Progressive Artists' Group circle</li><li><a href=\"#artist-mark-rothko\">Mark Rothko</a>: American colour painting of the kind Mehta saw in New York</li><li><a href=\"#artist-zao-wou-ki\">Zao Wou-Ki</a>: another Asian modernist who reworked what he learned abroad</li></ul>"
+        }
+      ],
+      "works": [
+        {
+          "title": "Trussed Bull",
+          "year": "1956",
+          "medium": "Oil on canvas",
+          "size": "37 x 41.5 in",
+          "note": "A bull with its legs tied, painted in heavy, dark paint. Saffronart sold it on 2 April 2025 for ₹61.80 crore, according to its press release.",
+          "src": [
+            "saffronart-pr-2025",
+            "volte-rickshaw"
+          ],
+          "tone": "#5A4632"
+        },
+        {
+          "title": "The Face",
+          "year": "1961",
+          "medium": "Oil on canvas",
+          "size": "100.5 x 152 cm",
+          "note": "Painted in London and shown at Bear Lane Gallery, Oxford, in 1962. Sold at Saffronart, Mumbai, on 10 December 2025 for ₹19,20,00,000 including buyer's premium.",
+          "src": [
+            "saffronart-face"
+          ],
+          "tone": "#4A4A40"
+        },
+        {
+          "title": "Gesture",
+          "year": "1977",
+          "medium": "Oil on canvas",
+          "size": "149.9 x 120 cm",
+          "note": "The diagonal broken into thin strokes that lock into the figures. Sold at Christie's New York on 25 March 2026 for US$3,979,000.",
+          "src": [
+            "christies-gesture"
+          ],
+          "tone": "#C8707A"
+        },
+        {
+          "title": "Rickshaw Puller",
+          "year": "2002",
+          "medium": "Acrylic on canvas",
+          "size": "149.9 x 90.2 cm",
+          "note": "A late return to a subject he first painted in 1956. Sold at Volte Una on 11 October 2026 for US$7,150,000 including a 10% buyer's premium, his auction record.",
+          "src": [
+            "volte-rickshaw"
+          ],
+          "tone": "#2F4A7A"
+        }
+      ],
+      "timeline": [
+        {
+          "when": "1925",
+          "what": "Born in Kapadvanj, Gujarat.",
+          "src": [
+            "wiki-tyeb"
+          ]
+        },
+        {
+          "when": "1947",
+          "what": "Sees a man killed during the riots in Bombay; starts at the Sir J.J. School of Art.",
+          "src": [
+            "wiki-tyeb",
+            "dag-tyeb"
+          ]
+        },
+        {
+          "when": "1952",
+          "what": "Diploma in painting.",
+          "src": [
+            "saffronart-tyeb"
+          ]
+        },
+        {
+          "when": "1956",
+          "what": "First Trussed Bull and Rickshaw Pullers paintings.",
+          "src": [
+            "aap-tyeb"
+          ]
+        },
+        {
+          "when": "1959",
+          "what": "Moves to London, where he stays until 1964.",
+          "src": [
+            "wiki-tyeb"
+          ]
+        },
+        {
+          "when": "1968",
+          "what": "Rockefeller fellowship in New York (DAG gives 1965); gold medal at the first Triennale, New Delhi.",
+          "src": [
+            "wiki-tyeb",
+            "dag-tyeb"
+          ]
+        },
+        {
+          "when": "1969",
+          "what": "First Diagonal painting.",
+          "src": [
+            "wiki-tyeb"
+          ]
+        },
+        {
+          "when": "1970",
+          "what": "Makes the film Koodal.",
+          "src": [
+            "wiki-tyeb"
+          ]
+        },
+        {
+          "when": "1984",
+          "what": "Artist in residence at Santiniketan; the Santiniketan Triptych follows.",
+          "src": [
+            "aap-tyeb"
+          ]
+        },
+        {
+          "when": "1988",
+          "what": "Kalidas Samman.",
+          "src": [
+            "wiki-tyeb"
+          ]
+        },
+        {
+          "when": "2007",
+          "what": "Padma Bhushan.",
+          "src": [
+            "pib-padma-tyeb"
+          ]
+        },
+        {
+          "when": "2009",
+          "what": "Dies in Mumbai on 2 July.",
+          "src": [
+            "wiki-tyeb"
+          ]
+        }
+      ],
+      "seen": "<p>The <i>Santiniketan Triptych</i> is in the National Gallery of Modern Art, New Delhi.<sup class=\"cite\"><a data-src=\"aap-tyeb\">[aap-tyeb]</a></sup> DAG also lists his work in the Kiran Nadar Museum of Art, the Jehangir Nicholson Art Foundation in Mumbai and the Roopankar Museum in Bhopal.<sup class=\"cite\"><a data-src=\"dag-tyeb\">[dag-tyeb]</a></sup> A centenary exhibition, <i>Tyeb Mehta: Bearing Weight (with the lightness of being)</i>, was shown in Mumbai and at the Kiran Nadar Museum of Art.<sup class=\"cite\"><a data-src=\"saffronart-face\">[saffronart-face]</a></sup><sup class=\"cite\"><a data-src=\"jstor-tyeb\">[jstor-tyeb]</a></sup></p>",
+      "related": [
+        "explained-tyeb-mehta-diagonal",
+        "explained-raza-bindu",
+        "how-to-look-at-a-painting",
+        "oil-and-acrylic"
+      ],
+      "research": [
+        "Photographs with permission to publish",
+        "Museum pages for works in public collections",
+        "The exact year of his New York fellowship (1965 or 1968)",
+        "Saffronart lot pages, which were behind a security check"
+      ]
     }
   ],
   "articles": [
@@ -14740,6 +15060,29 @@
       ],
       "compare": true,
       "body": "\n  <p>Put side by side, these two artists could hardly look more different. <a href=\"#artist-zara-muse\">Zara Muse</a> makes solid, textured portraits meant to hang on a wall for decades. <a href=\"#artist-konn-artiss\">Konn Artiss</a> makes interventions that are designed to vanish within days. Yet both are, in their own way, talking about value.</p>\n  <h2>Permanence and its opposite</h2>\n  <p>Muse's paintings are about building up: layer after layer of paint, a career built from a personal turning point, portraits of women chosen for their strength.<sup class=\"cite\"><a data-src=\"ap-muse\">[ap-muse]</a></sup> Artiss's work is about things falling apart: frozen effigies of famous artists left to melt, newspapers made to be thrown away.<sup class=\"cite\"><a data-src=\"ap-antifrieze\">[ap-antifrieze]</a></sup></p>\n  <h2>What each asks of you</h2>\n  <p>A Muse painting asks you to slow down and look closely at a surface. An Artiss intervention asks you to notice the system around the art: who is famous, who is paid, who controls the street. Reading them together is a useful reminder that contemporary art covers both: the made object and the questions about why objects are valued at all.</p>\n  "
+    },
+    {
+      "slug": "explained-tyeb-mehta-diagonal",
+      "section": "explained",
+      "kicker": "Artwork explained",
+      "artists": [
+        "tyeb-mehta"
+      ],
+      "tone": "#2F4A7A",
+      "title": "Tyeb Mehta's diagonal, explained",
+      "dek": "From 1969 Tyeb Mehta drew a single line across his canvases and let it cut through everything in its way. Where it came from, and what to look for.",
+      "credit": "",
+      "minutes": 4,
+      "updated": "December 2026",
+      "sources": [
+        "christies-gesture",
+        "wiki-tyeb",
+        "dag-tyeb",
+        "aap-tyeb",
+        "saffronart-face",
+        "jstor-tyeb"
+      ],
+      "body": "\n<p><b>Artist:</b> <a href=\"#artist-tyeb-mehta\">Tyeb Mehta</a>. <b>Example:</b> <i>Gesture</i>, 1977, oil on canvas, 149.9 by 120 cm.<sup class=\"cite\"><a data-src=\"christies-gesture\">[christies-gesture]</a></sup> He painted his first Diagonal in 1969.<sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"dag-tyeb\">[dag-tyeb]</a></sup></p>\n<h2>Where the line came from</h2>\n<p>Mehta's paintings of the 1950s were heavy and dark: a bull with its legs bound, figures slumped in thick paint.<sup class=\"cite\"><a data-src=\"aap-tyeb\">[aap-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"saffronart-face\">[saffronart-face]</a></sup> A year in New York on a Rockefeller fellowship showed him American minimal painting, and DAG describes the encounter as a revelation for him.<sup class=\"cite\"><a data-src=\"dag-tyeb\">[dag-tyeb]</a></sup> In 1969, according to DAG and Wikipedia, he flung a streak of paint across a canvas and kept the accident. That streak became the diagonal.<sup class=\"cite\"><a data-src=\"dag-tyeb\">[dag-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup></p>\n<h2>What to look at</h2>\n<p><b>The line.</b> Find it first. It runs from one edge to the other and divides the picture into two fields of flat colour.</p>\n<p><b>What it cuts.</b> Look at the figure. A body may sit half in one colour and half in another, as if the picture had been torn and joined again. In <i>Gesture</i> the line has broken into thin strokes that interlock with limbs painted in coral, lavender and white.<sup class=\"cite\"><a data-src=\"christies-gesture\">[christies-gesture]</a></sup></p>\n<p><b>The outline.</b> A thick black contour holds each figure together. There is almost no shading, so the drawing does the work.</p>\n<h2>What it means</h2>\n<p>Mehta did not leave a key to the diagonal, so any meaning is a reading. Writers often connect his broken and falling figures to the man he saw killed in Bombay in 1947.<sup class=\"cite\"><a data-src=\"jstor-tyeb\">[jstor-tyeb]</a></sup><sup class=\"cite\"><a data-src=\"wiki-tyeb\">[wiki-tyeb]</a></sup> Our reading: the line lets him show violence without painting it. Nothing in the picture is bleeding, yet everything in it has been split.</p>\n<h2>After the diagonal</h2>\n<p>He kept using the device, with variations, for the rest of his life, in falling figures, in Kali and in Mahishasura.<sup class=\"cite\"><a data-src=\"aap-tyeb\">[aap-tyeb]</a></sup> In 2006 he told the New York Times that there had been no modern Indian tradition to turn to, and that one had to create from nowhere.<sup class=\"cite\"><a data-src=\"aap-tyeb\">[aap-tyeb]</a></sup></p>\n"
     }
   ],
   "guides": [

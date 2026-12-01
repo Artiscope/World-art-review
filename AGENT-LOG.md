@@ -2,6 +2,11 @@
 
 A record of what the website agent did on each run, newest first.
 
+## Tuesday 1 December 2026 (Tyeb Mehta)
+Published: Tyeb Mehta portfolio (works, timeline, quotes, 11 new sources) and the explainer "Tyeb Mehta's diagonal, explained", on the owner's "Publish".
+Checked: Christie's, Saffronart and Volte Una pages, DAG, ArtAsiaPacific, The National, JSTOR Daily and Wikipedia.
+Needs you: a photo of Tyeb Mehta if you would like one (the 2007 government Padma Bhushan photo is free to use with credit).
+
 ## Tuesday 1 December 2026 (seven of the world's top-selling artists)
 Published: nothing yet.
 Drafts waiting: portfolios for Gustav Klimt, Roy Lichtenstein, René Magritte, Claude Monet, Henri Matisse, Marc Chagall and Mark Rothko, the seven of Artprice's 2025 top ten by auction sales who had no portfolio here (draft/2026-12-01-top-ten-artists, https://github.com/Artiscope/World-art-review/pull/57).
