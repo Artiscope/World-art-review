@@ -3044,6 +3044,153 @@
       "date": "11 February 2020",
       "kind": "Auction house press release",
       "url": "https://www.sothebys.com/en/press/Sothebys-Contemporary-Art-Evening-Auction-Totals-%C2%A392.5-million-in-London"
+    },
+    "ap-2025": {
+      "title": "The Art Market in 2025 (PDF report; top 500 artists p. 84, top 100 lots p. 82)",
+      "pub": "Artprice",
+      "date": "March 2026, read 1 December 2026",
+      "kind": "Auction report",
+      "url": "https://imgpublic.artprice.com/pdf/the-art-market-in-2025.pdf"
+    },
+    "belv-klimt": {
+      "title": "Who Was Gustav Klimt?",
+      "pub": "Belvedere, Vienna",
+      "date": "read 1 December 2026",
+      "kind": "Museum page",
+      "url": "https://www.belvedere.at/en/stories/who-was-gustav-klimt"
+    },
+    "belv-klimt-gold": {
+      "title": "Why did Gustav Klimt use gold?",
+      "pub": "Belvedere, Vienna",
+      "date": "read 1 December 2026",
+      "kind": "Museum page",
+      "url": "https://www.belvedere.at/en/stories/why-did-gustav-klimt-use-gold"
+    },
+    "ma-litzlbergkeller": {
+      "title": "Gustav Klimt, Litzlbergkeller, Christie's New York, 17 November 2026, lot 20 A",
+      "pub": "MutualArt",
+      "date": "read 1 December 2026",
+      "kind": "Auction database",
+      "url": "https://www.mutualart.com/Artwork/Litzlbergkeller/D501E8871762804F528509D1EBEA0B4A"
+    },
+    "whitney-lichtenstein": {
+      "title": "Roy Lichtenstein",
+      "pub": "Whitney Museum of American Art",
+      "date": "read 1 December 2026",
+      "kind": "Museum artist page",
+      "url": "https://whitney.org/artists/779"
+    },
+    "saam-lichtenstein": {
+      "title": "Roy Lichtenstein",
+      "pub": "Smithsonian American Art Museum",
+      "date": "read 1 December 2026",
+      "kind": "Museum artist page",
+      "url": "https://americanart.si.edu/node/4047"
+    },
+    "ma-anxious-girl": {
+      "title": "Roy Lichtenstein, Anxious Girl, Christie's New York, 18 May 2026, lot 24 A",
+      "pub": "MutualArt",
+      "date": "read 1 December 2026",
+      "kind": "Auction database",
+      "url": "https://www.mutualart.com/Artwork/Anxious-Girl/EF2AE14EB4864A229046FBAD91B60FB3"
+    },
+    "jsma-magritte": {
+      "title": "Research guide: René Magritte (PDF)",
+      "pub": "Jordan Schnitzer Museum of Art, University of Oregon",
+      "date": "read 1 December 2026",
+      "kind": "Museum source",
+      "url": "https://jsma.uoregon.edu/sites/default/files/2025-03/jsma-research-guide-rene-magritte.pdf"
+    },
+    "moma-magritte": {
+      "title": "Magritte: The Mystery of the Ordinary, 1926 to 1938 (catalogue preview, PDF)",
+      "pub": "The Museum of Modern Art",
+      "date": "read 1 December 2026",
+      "kind": "Museum source",
+      "url": "https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3187/MoMA_Magritte_PREVIEW.pdf"
+    },
+    "ma-ami-ordre": {
+      "title": "René Magritte, L'Ami de l'ordre, Sotheby's New York, 18 November 2026, lot 107",
+      "pub": "MutualArt",
+      "date": "read 1 December 2026",
+      "kind": "Auction database",
+      "url": "https://www.mutualart.com/Artwork/L-Ami-de-l-ordre/3D487882632AB9E319CC55F41FEB3F21"
+    },
+    "met-monet": {
+      "title": "Claude Monet (1840 to 1926)",
+      "pub": "The Metropolitan Museum of Art",
+      "date": "read 1 December 2026",
+      "kind": "Museum page",
+      "url": "https://www.metmuseum.org/essays/claude-monet-1840-1926"
+    },
+    "mdig-monet": {
+      "title": "Claude Monet, biography",
+      "pub": "Musée des impressionnismes Giverny",
+      "date": "read 1 December 2026",
+      "kind": "Museum page",
+      "url": "https://www.mdig.fr/en/discover-the-museum/explore-impressionism/artists/claude-monet-biography/"
+    },
+    "ma-iris": {
+      "title": "Claude Monet, Iris, Sotheby's Paris, 22 October 2026, lot 4",
+      "pub": "MutualArt",
+      "date": "read 1 December 2026",
+      "kind": "Auction database",
+      "url": "https://www.mutualart.com/Artwork/Iris/78FD09C0B607920A91C4A4B24E3DF302"
+    },
+    "moma-matisse": {
+      "title": "About Matisse",
+      "pub": "The Museum of Modern Art",
+      "date": "read 1 December 2026",
+      "kind": "Museum page",
+      "url": "https://www.moma.org/interactives/exhibitions/2014/matisse/about-matisse.html"
+    },
+    "nga-matisse": {
+      "title": "Henri Matisse",
+      "pub": "National Gallery of Art, Washington",
+      "date": "read 1 December 2026",
+      "kind": "Museum artist page",
+      "url": "https://nga.gov/collection/artist-info.1706.html"
+    },
+    "ma-chaise-lorraine": {
+      "title": "Henri Matisse, La Chaise lorraine, Sotheby's New York, 19 May 2026, lot 19",
+      "pub": "MutualArt",
+      "date": "read 1 December 2026",
+      "kind": "Auction database",
+      "url": "https://www.mutualart.com/Artwork/La-Chaise-lorraine/60B3D3B7062CD5741E33A40599659B07"
+    },
+    "brit-chagall": {
+      "title": "Marc Chagall",
+      "pub": "Britannica",
+      "date": "read 1 December 2026",
+      "kind": "Encyclopedia entry",
+      "url": "https://www.britannica.com/biography/Marc-Chagall"
+    },
+    "moma-chagall-village": {
+      "title": "Marc Chagall, I and the Village",
+      "pub": "The Museum of Modern Art",
+      "date": "read 1 December 2026",
+      "kind": "Museum collection record",
+      "url": "https://www.moma.org/collection/works/78984"
+    },
+    "ma-paysans": {
+      "title": "Marc Chagall, Les paysans, Sotheby's Hong Kong, 28 September 2026, lot 135",
+      "pub": "MutualArt",
+      "date": "read 1 December 2026",
+      "kind": "Auction database",
+      "url": "https://www.mutualart.com/Artwork/Les-paysans/01E25A53B39E0EC14AAD5DAD3D6634B7"
+    },
+    "whitney-rothko": {
+      "title": "Mark Rothko",
+      "pub": "Whitney Museum of American Art",
+      "date": "read 1 December 2026",
+      "kind": "Museum artist page",
+      "url": "https://whitney.org/artists/1132"
+    },
+    "ma-rothko-15": {
+      "title": "Mark Rothko, No. 15 (Two Greens and Red Stripe), Christie's New York, 18 May 2026, lot 21 A",
+      "pub": "MutualArt",
+      "date": "read 1 December 2026",
+      "kind": "Auction database",
+      "url": "https://www.mutualart.com/Artwork/No--15--Two-Greens-and-Red-Stripe-/32BD86D9D53282A4147BAB7AB35A4DD9"
     }
   },
   "artists": [
@@ -11849,6 +11996,1212 @@
         "Year the Market Photo Workshop course was completed (2003 in one source)",
         "Start date of Brave Beauties",
         "Galleries that represent them"
+      ]
+    },
+    {
+      "published": true,
+      "checked": "1 December 2026",
+      "slug": "gustav-klimt",
+      "name": "Gustav Klimt",
+      "letter": "K",
+      "ghostWords": [
+        "Gold",
+        "leaf,",
+        "laid",
+        "flat."
+      ],
+      "tag": "Painting",
+      "place": "Vienna",
+      "tone": "#8A6D2E",
+      "heroTone": "#8A6D2E",
+      "summary": "The Viennese painter who co-founded the Secession and pressed real gold leaf into his canvases.",
+      "dek": "Gustav Klimt led Vienna's break with the academy in 1897, then spent his best years making pictures where skin, pattern and gold run into one another. In 2025 he sold more at auction than any other artist, almost all of it on one night.",
+      "glance": [
+        [
+          "Born",
+          "14 July 1862",
+          [
+            "belv-klimt"
+          ]
+        ],
+        [
+          "Died",
+          "Vienna, 6 February 1918",
+          [
+            "belv-klimt"
+          ]
+        ],
+        [
+          "Media",
+          "Oil, gold and silver leaf, drawing",
+          [
+            "belv-klimt-gold"
+          ]
+        ],
+        [
+          "Founded",
+          "The Vienna Secession, 1897",
+          [
+            "belv-klimt"
+          ]
+        ],
+        [
+          "2025 at auction",
+          "First worldwide, US$397.4 million with fees",
+          [
+            "ap-2025"
+          ]
+        ]
+      ],
+      "sections": [
+        {
+          "id": "bio",
+          "title": "Who was Gustav Klimt?",
+          "html": "<p>Klimt's father was an engraver. Gustav trained with his brother Ernst at the School of Applied Arts in Vienna, and with Franz Matsch the brothers painted ten ceiling pictures on the history of theatre for the Burgtheater.<sup class=\"cite\"><a data-src=\"belv-klimt\">[belv-klimt]</a></sup> In 1892 his father and Ernst both died within months, and the Belvedere dates a long personal crisis, and a change of style, from then.<sup class=\"cite\"><a data-src=\"belv-klimt\">[belv-klimt]</a></sup></p>"
+        },
+        {
+          "id": "style",
+          "title": "Style and technique",
+          "html": "<p>From around 1901 he set real gold leaf, silver and other metals into his paintings, looking to Byzantine mosaics and Japanese art.<sup class=\"cite\"><a data-src=\"belv-klimt-gold\">[belv-klimt-gold]</a></sup> The gold flattens the picture, and the bodies seem to melt into ornament, while the skin is painted in pale, almost see-through tones.<sup class=\"cite\"><a data-src=\"belv-klimt-gold\">[belv-klimt-gold]</a></sup> His landscapes are square and densely patterned, and the Belvedere likens them to woven wall hangings.<sup class=\"cite\"><a data-src=\"belv-klimt\">[belv-klimt]</a></sup></p><h3>How to read one</h3><p>Our reading: look for where the painting stops being flat. Faces, hands and feet are modelled like flesh; everything else is pattern. That contrast is the point.</p>"
+        },
+        {
+          "id": "life",
+          "title": "Life and career",
+          "html": "<p>In 1897 he left the Künstlerhaus, co-founded the Secession and became its first president.<sup class=\"cite\"><a data-src=\"belv-klimt\">[belv-klimt]</a></sup> The faculty paintings he made for the University of Vienna were judged too modern and provocative, and afterwards he turned away from state commissions.<sup class=\"cite\"><a data-src=\"belv-klimt\">[belv-klimt]</a></sup></p><p>At auction he was the top-selling artist of 2025, with US$397.4 million including fees from 101 lots, according to Artprice.<sup class=\"cite\"><a data-src=\"ap-2025\">[ap-2025]</a></sup> Three paintings from the collection of Leonard Lauder, sold at Sotheby's New York on 18 November 2025, made up most of that, led by <i>Bildnis Elisabeth Lederer</i> at US$236.36 million.<sup class=\"cite\"><a data-src=\"ap-2025\">[ap-2025]</a></sup> In 2026 <i>Litzlbergkeller</i>, a lakeside landscape, made US$82,330,000 with fees at Christie's New York on 17 November.<sup class=\"cite\"><a data-src=\"ma-litzlbergkeller\">[ma-litzlbergkeller]</a></sup></p>"
+        },
+        {
+          "id": "explore",
+          "title": "Explore more",
+          "html": "<p>Portfolios on this site that connect with this one.</p><ul><li><a href=\"#artist-vincent-van-gogh\">Vincent van Gogh</a>: another painter whose landscapes are built from pattern and colour</li><li><a href=\"#artist-wassily-kandinsky\">Wassily Kandinsky</a>: another painter for whom colour and pattern carry the feeling</li><li><a href=\"#artist-claude-monet\">Claude Monet</a>: a landscape painter at the top of the same auction lists</li></ul>"
+        }
+      ],
+      "works": [
+        {
+          "title": "Judith I",
+          "year": "1901",
+          "medium": "Paint and real gold leaf",
+          "size": "To confirm",
+          "note": "His first large-scale use of real gold leaf. Belvedere, Vienna.",
+          "src": [
+            "belv-klimt-gold"
+          ],
+          "tone": "#8A6D2E"
+        },
+        {
+          "title": "Beethoven Frieze",
+          "year": "1901 to 1902",
+          "medium": "To confirm",
+          "size": "To confirm",
+          "note": "Owned by the Belvedere and on permanent loan to the Secession building.",
+          "src": [
+            "belv-klimt"
+          ],
+          "tone": "#6B5A3E"
+        },
+        {
+          "title": "The Kiss",
+          "year": "1908 to 1909",
+          "medium": "To confirm",
+          "size": "To confirm",
+          "note": "Belvedere, Vienna.",
+          "src": [
+            "belv-klimt"
+          ],
+          "tone": "#A88A3A"
+        }
+      ],
+      "timeline": [
+        {
+          "when": "1862",
+          "what": "Born on 14 July.",
+          "src": [
+            "belv-klimt"
+          ]
+        },
+        {
+          "when": "1892",
+          "what": "His father and brother Ernst die.",
+          "src": [
+            "belv-klimt"
+          ]
+        },
+        {
+          "when": "1897",
+          "what": "Co-founds the Vienna Secession.",
+          "src": [
+            "belv-klimt"
+          ]
+        },
+        {
+          "when": "1901",
+          "what": "Judith I, with real gold leaf.",
+          "src": [
+            "belv-klimt-gold"
+          ]
+        },
+        {
+          "when": "1908",
+          "what": "Begins The Kiss.",
+          "src": [
+            "belv-klimt"
+          ]
+        },
+        {
+          "when": "1918",
+          "what": "Dies in Vienna on 6 February.",
+          "src": [
+            "belv-klimt"
+          ]
+        },
+        {
+          "when": "2025",
+          "what": "Top-selling artist at auction worldwide.",
+          "src": [
+            "ap-2025"
+          ]
+        }
+      ],
+      "seen": "<p><i>Judith I</i> and <i>The Kiss</i> are at the Belvedere in Vienna, and the <i>Beethoven Frieze</i> is shown in the Secession building.<sup class=\"cite\"><a data-src=\"belv-klimt\">[belv-klimt]</a></sup><sup class=\"cite\"><a data-src=\"belv-klimt-gold\">[belv-klimt-gold]</a></sup></p>",
+      "related": [
+        "a-how-to-look-at-a-painting",
+        "a-oil-and-acrylic"
+      ],
+      "research": [
+        "Sizes of the key works",
+        "Christie's own lot page for Litzlbergkeller, to confirm the hammer price"
+      ]
+    },
+    {
+      "published": true,
+      "checked": "1 December 2026",
+      "slug": "roy-lichtenstein",
+      "name": "Roy Lichtenstein",
+      "letter": "L",
+      "ghostWords": [
+        "Dots,",
+        "outlines,",
+        "speech",
+        "bubbles."
+      ],
+      "tag": "Pop art",
+      "place": "New York",
+      "tone": "#C8302E",
+      "heroTone": "#C8302E",
+      "summary": "The New York Pop painter who copied the look of cheap comic-strip printing by hand, dot by dot.",
+      "dek": "From 1961 Roy Lichtenstein painted panels lifted from comics and adverts, complete with the printed dots, thick black lines and flat colour. It looks mechanical. Every picture was made by hand.",
+      "glance": [
+        [
+          "Born",
+          "New York City, 27 October 1923",
+          [
+            "whitney-lichtenstein",
+            "saam-lichtenstein"
+          ]
+        ],
+        [
+          "Died",
+          "New York City, 1997",
+          [
+            "saam-lichtenstein"
+          ]
+        ],
+        [
+          "Trained",
+          "Art Students League; Ohio State University",
+          [
+            "whitney-lichtenstein"
+          ]
+        ],
+        [
+          "Label",
+          "Pop art",
+          [
+            "whitney-lichtenstein"
+          ]
+        ],
+        [
+          "2025 at auction",
+          "Third worldwide, US$172.3 million with fees",
+          [
+            "ap-2025"
+          ]
+        ]
+      ],
+      "sections": [
+        {
+          "id": "bio",
+          "title": "Who was Roy Lichtenstein?",
+          "html": "<p>Lichtenstein studied with Reginald Marsh at the Art Students League in New York and then at Ohio State University.<sup class=\"cite\"><a data-src=\"whitney-lichtenstein\">[whitney-lichtenstein]</a></sup> After three years in the Army in Europe he took his first degree there in 1946.<sup class=\"cite\"><a data-src=\"saam-lichtenstein\">[saam-lichtenstein]</a></sup> The Smithsonian American Art Museum names a 1960 painting of Mickey Mouse as the turning point.<sup class=\"cite\"><a data-src=\"saam-lichtenstein\">[saam-lichtenstein]</a></sup></p>"
+        },
+        {
+          "id": "style",
+          "title": "Style and technique",
+          "html": "<p>From 1961 his subjects came from comic books, cartoons and advertisements, painted to imitate commercial printing.<sup class=\"cite\"><a data-src=\"whitney-lichtenstein\">[whitney-lichtenstein]</a></sup> He sketched an image, projected and traced it, then filled the outlines and laid the dots through a stencil to look like the Ben-Day dots of printed comics, with solid colour and heavy black lines.<sup class=\"cite\"><a data-src=\"whitney-lichtenstein\">[whitney-lichtenstein]</a></sup> In <i>Little Big Painting</i> he turned the loose brushstroke of Abstract Expressionism into something drawn and planned.<sup class=\"cite\"><a data-src=\"whitney-lichtenstein\">[whitney-lichtenstein]</a></sup></p><h3>How to read one</h3><p>Our reading: stand close, then step back. Up close the dots are uneven and plainly hand-made; from across the room the picture reads like a page from a comic.</p>"
+        },
+        {
+          "id": "life",
+          "title": "Life and career",
+          "html": "<p><i>Girl in Window</i>, now at the Whitney, was a study for a mural for the New York State Pavilion at the 1964 World's Fair.<sup class=\"cite\"><a data-src=\"whitney-lichtenstein\">[whitney-lichtenstein]</a></sup></p><p>He was third in Artprice's ranking of artists at auction for 2025, with US$172.3 million including fees from 866 lots, though no single lot made more than US$5.5 million.<sup class=\"cite\"><a data-src=\"ap-2025\">[ap-2025]</a></sup> In 2026 <i>Anxious Girl</i> made US$46,060,000 with fees at Christie's New York on 18 May.<sup class=\"cite\"><a data-src=\"ma-anxious-girl\">[ma-anxious-girl]</a></sup></p>"
+        },
+        {
+          "id": "words",
+          "title": "In their own words",
+          "html": "<blockquote>I was brought up on abstract expressionism<cite>Lichtenstein, quoted by the Smithsonian American Art Museum<sup class=\"cite\"><a data-src=\"saam-lichtenstein\">[saam-lichtenstein]</a></sup></cite></blockquote>"
+        },
+        {
+          "id": "explore",
+          "title": "Explore more",
+          "html": "<p>Portfolios on this site that connect with this one.</p><ul><li><a href=\"#artist-andy-warhol\">Andy Warhol</a>: the other great name of New York Pop</li><li><a href=\"#artist-keith-haring\">Keith Haring</a>: bold outlines and flat colour, a generation later</li><li><a href=\"#artist-takashi-murakami\">Takashi Murakami</a>: cartoon imagery treated as high art</li></ul>"
+        }
+      ],
+      "works": [
+        {
+          "title": "Drowning Girl",
+          "year": "1963",
+          "medium": "Painting",
+          "size": "To confirm",
+          "note": "Museum of Modern Art, New York.",
+          "src": [
+            "saam-lichtenstein"
+          ],
+          "tone": "#2E5E9C"
+        },
+        {
+          "title": "Girl in Window",
+          "year": "To confirm",
+          "medium": "Painting",
+          "size": "To confirm",
+          "note": "Study for a 1964 World's Fair mural. Whitney Museum of American Art.",
+          "src": [
+            "whitney-lichtenstein"
+          ],
+          "tone": "#C8302E"
+        },
+        {
+          "title": "Little Big Painting",
+          "year": "To confirm",
+          "medium": "Painting",
+          "size": "To confirm",
+          "note": "A brushstroke, flattened and planned. Whitney Museum of American Art.",
+          "src": [
+            "whitney-lichtenstein"
+          ],
+          "tone": "#D9B42E"
+        }
+      ],
+      "timeline": [
+        {
+          "when": "1923",
+          "what": "Born in New York City on 27 October.",
+          "src": [
+            "whitney-lichtenstein"
+          ]
+        },
+        {
+          "when": "1946",
+          "what": "Graduates from Ohio State after Army service.",
+          "src": [
+            "saam-lichtenstein"
+          ]
+        },
+        {
+          "when": "1960",
+          "what": "Paints Mickey Mouse, his turning point.",
+          "src": [
+            "saam-lichtenstein"
+          ]
+        },
+        {
+          "when": "1961",
+          "what": "Begins painting from comics and adverts.",
+          "src": [
+            "whitney-lichtenstein"
+          ]
+        },
+        {
+          "when": "1997",
+          "what": "Dies in New York City.",
+          "src": [
+            "saam-lichtenstein"
+          ]
+        },
+        {
+          "when": "2025",
+          "what": "Third among artists at auction worldwide.",
+          "src": [
+            "ap-2025"
+          ]
+        }
+      ],
+      "seen": "<p>The Whitney Museum in New York owns <i>Girl in Window</i> and <i>Little Big Painting</i>, and <i>Drowning Girl</i> is at the Museum of Modern Art.<sup class=\"cite\"><a data-src=\"whitney-lichtenstein\">[whitney-lichtenstein]</a></sup><sup class=\"cite\"><a data-src=\"saam-lichtenstein\">[saam-lichtenstein]</a></sup></p>",
+      "related": [
+        "a-how-prints-are-made",
+        "a-original-vs-print"
+      ],
+      "research": [
+        "Dates and sizes of Girl in Window and Little Big Painting from the Whitney catalogue records",
+        "Christie's own lot page for Anxious Girl"
+      ]
+    },
+    {
+      "published": true,
+      "checked": "1 December 2026",
+      "slug": "rene-magritte",
+      "name": "René Magritte",
+      "letter": "M",
+      "ghostWords": [
+        "A pipe,",
+        "a hat,",
+        "a cloud."
+      ],
+      "tag": "Surrealism",
+      "place": "Brussels and Paris",
+      "tone": "#3E5A7A",
+      "heroTone": "#3E5A7A",
+      "summary": "The Belgian Surrealist who painted ordinary things very plainly and then put them where they could not be.",
+      "dek": "René Magritte's pictures are painted in a flat, careful, almost schoolroom manner. That is what makes them strange: a bowler hat, a sky or an apple, shown with total calm in an impossible place.",
+      "glance": [
+        [
+          "Born",
+          "Belgium, 1898",
+          [
+            "jsma-magritte"
+          ]
+        ],
+        [
+          "Died",
+          "1967",
+          [
+            "jsma-magritte"
+          ]
+        ],
+        [
+          "Trained",
+          "Académie Royale des Beaux-Arts, Brussels",
+          [
+            "jsma-magritte"
+          ]
+        ],
+        [
+          "Label",
+          "Surrealism",
+          [
+            "jsma-magritte"
+          ]
+        ],
+        [
+          "2025 at auction",
+          "Fourth worldwide, US$171.7 million with fees",
+          [
+            "ap-2025"
+          ]
+        ]
+      ],
+      "sections": [
+        {
+          "id": "bio",
+          "title": "Who was René Magritte?",
+          "html": "<p>Magritte was born and grew up in Belgium and studied at the Académie Royale des Beaux-Arts in Brussels.<sup class=\"cite\"><a data-src=\"jsma-magritte\">[jsma-magritte]</a></sup> He spent time in Paris and was a central figure in the Surrealist group there.<sup class=\"cite\"><a data-src=\"jsma-magritte\">[jsma-magritte]</a></sup> MoMA's catalogue divides his early career into Brussels from 1926 to 1927, Paris from 1927 to 1930, and Brussels again from 1930.<sup class=\"cite\"><a data-src=\"moma-magritte\">[moma-magritte]</a></sup></p>"
+        },
+        {
+          "id": "style",
+          "title": "Style and technique",
+          "html": "<p>He began with Cubism and Futurism before finding the manner he is known for.<sup class=\"cite\"><a data-src=\"jsma-magritte\">[jsma-magritte]</a></sup> MoMA calls his style famously deadpan, with a nominally academic technique, and credits him with a new, non-academic approach to painting figures.<sup class=\"cite\"><a data-src=\"moma-magritte\">[moma-magritte]</a></sup> The Jordan Schnitzer Museum sums up his aim as making the familiar unfamiliar.<sup class=\"cite\"><a data-src=\"jsma-magritte\">[jsma-magritte]</a></sup></p><h3>How to read one</h3><p>Our reading: name each object first, out loud if it helps. Then ask what is wrong with where it is, or with its size, or with the light. The painting is the gap between the two.</p>"
+        },
+        {
+          "id": "life",
+          "title": "Life and career",
+          "html": "<p>He was fourth in Artprice's ranking of artists at auction for 2025, with US$171.7 million including fees, led by <i>L'empire des lumières</i> (1949) at US$34.9 million at Christie's New York in May.<sup class=\"cite\"><a data-src=\"ap-2025\">[ap-2025]</a></sup> In 2026 <i>L'Ami de l'ordre</i> (1964), a bowler-hatted figure against a night landscape, made US$45,530,000 with fees at Sotheby's New York on 18 November.<sup class=\"cite\"><a data-src=\"ma-ami-ordre\">[ma-ami-ordre]</a></sup></p>"
+        },
+        {
+          "id": "words",
+          "title": "In their own words",
+          "html": "<blockquote>everyday objects shriek out loud<cite>Magritte, quoted in MoMA's catalogue<sup class=\"cite\"><a data-src=\"moma-magritte\">[moma-magritte]</a></sup></cite></blockquote><blockquote>It is an act of black magic to turn woman's flesh into sky.<cite>Magritte on Le miroir universel, quoted by the Jordan Schnitzer Museum of Art<sup class=\"cite\"><a data-src=\"jsma-magritte\">[jsma-magritte]</a></sup></cite></blockquote>"
+        },
+        {
+          "id": "explore",
+          "title": "Explore more",
+          "html": "<p>Portfolios on this site that connect with this one.</p><ul><li><a href=\"#artist-frida-kahlo\">Frida Kahlo</a>: often called a Surrealist, a label she turned down</li><li><a href=\"#artist-pablo-picasso\">Pablo Picasso</a>: the Cubism Magritte started from</li><li><a href=\"#artist-marc-chagall\">Marc Chagall</a>: dream logic of a gentler kind</li></ul>"
+        }
+      ],
+      "works": [
+        {
+          "title": "Nu allongé",
+          "year": "1923",
+          "medium": "Oil on canvas",
+          "size": "To confirm",
+          "note": "Private collection.",
+          "src": [
+            "jsma-magritte"
+          ],
+          "tone": "#A88A6E"
+        },
+        {
+          "title": "Le miroir universel",
+          "year": "1938 to 1939",
+          "medium": "Oil on canvas",
+          "size": "To confirm",
+          "note": "Private collection.",
+          "src": [
+            "jsma-magritte"
+          ],
+          "tone": "#6E8AA8"
+        },
+        {
+          "title": "L'Ami de l'ordre",
+          "year": "1964",
+          "medium": "Oil on canvas",
+          "size": "To confirm",
+          "note": "Sold for US$45,530,000 with fees, Sotheby's New York, 18 November 2026.",
+          "src": [
+            "ma-ami-ordre"
+          ],
+          "tone": "#2E3E5A"
+        }
+      ],
+      "timeline": [
+        {
+          "when": "1898",
+          "what": "Born in Belgium.",
+          "src": [
+            "jsma-magritte"
+          ]
+        },
+        {
+          "when": "1923",
+          "what": "Nu allongé.",
+          "src": [
+            "jsma-magritte"
+          ]
+        },
+        {
+          "when": "1927",
+          "what": "Moves to Paris.",
+          "src": [
+            "moma-magritte"
+          ]
+        },
+        {
+          "when": "1930",
+          "what": "Back in Brussels.",
+          "src": [
+            "moma-magritte"
+          ]
+        },
+        {
+          "when": "1967",
+          "what": "Dies.",
+          "src": [
+            "jsma-magritte"
+          ]
+        },
+        {
+          "when": "2025",
+          "what": "Fourth among artists at auction worldwide.",
+          "src": [
+            "ap-2025"
+          ]
+        }
+      ],
+      "seen": "<p>The Museum of Modern Art in New York has published the catalogue of its exhibition on his early years, which is a good starting point.<sup class=\"cite\"><a data-src=\"moma-magritte\">[moma-magritte]</a></sup></p>",
+      "related": [
+        "a-how-to-look-at-a-painting",
+        "a-oil-and-acrylic"
+      ],
+      "research": [
+        "Place and exact dates of birth and death from a primary source",
+        "Museums that show his work permanently"
+      ]
+    },
+    {
+      "published": true,
+      "checked": "1 December 2026",
+      "slug": "claude-monet",
+      "name": "Claude Monet",
+      "letter": "M",
+      "ghostWords": [
+        "The",
+        "same",
+        "haystack,",
+        "all",
+        "day."
+      ],
+      "tag": "Impressionism",
+      "place": "Le Havre, Paris and Giverny",
+      "tone": "#5E8A7A",
+      "heroTone": "#5E8A7A",
+      "summary": "The French painter whose Impression, Sunrise gave Impressionism its name, and who spent his last decades painting his own water garden.",
+      "dek": "Claude Monet painted outdoors, fast, to catch how light changed. In the 1890s he went further, painting the same haystack or cathedral front again and again through the day. At Giverny he built the pond he would paint for thirty years.",
+      "glance": [
+        [
+          "Born",
+          "Paris, 1840",
+          [
+            "mdig-monet"
+          ]
+        ],
+        [
+          "Died",
+          "Giverny, 1926, aged 86",
+          [
+            "mdig-monet",
+            "met-monet"
+          ]
+        ],
+        [
+          "Grew up",
+          "Le Havre",
+          [
+            "met-monet"
+          ]
+        ],
+        [
+          "Label",
+          "Impressionism",
+          [
+            "met-monet"
+          ]
+        ],
+        [
+          "2025 at auction",
+          "Seventh worldwide, US$148.2 million with fees",
+          [
+            "ap-2025"
+          ]
+        ]
+      ],
+      "sections": [
+        {
+          "id": "bio",
+          "title": "Who was Claude Monet?",
+          "html": "<p>Monet grew up in Le Havre, where his father was a wholesale grocer. The painter Eugène Boudin encouraged him to work outdoors, and he learned informally from Johan Barthold Jongkind.<sup class=\"cite\"><a data-src=\"met-monet\">[met-monet]</a></sup></p>"
+        },
+        {
+          "id": "style",
+          "title": "Style and technique",
+          "html": "<p>He often painted large canvases out of doors and finished them in the studio.<sup class=\"cite\"><a data-src=\"met-monet\">[met-monet]</a></sup> In the 1890s he painted series: Haystacks in 1891, Poplars in 1892 and Rouen Cathedral in 1894, each the same subject at different times of day.<sup class=\"cite\"><a data-src=\"met-monet\">[met-monet]</a></sup> In his late work, the Giverny museum says, forms dissolve in the light.<sup class=\"cite\"><a data-src=\"mdig-monet\">[mdig-monet]</a></sup></p><h3>How to read one</h3><p>Our reading: ask what time of day it is and what the weather is doing. Monet's real subject is usually the light, and the haystack or the bridge is there to catch it.</p>"
+        },
+        {
+          "id": "life",
+          "title": "Life and career",
+          "html": "<p><i>Impression, Sunrise</i> (1873) was shown at the independent exhibition of 1874, and the group took its name from it.<sup class=\"cite\"><a data-src=\"met-monet\">[met-monet]</a></sup> The Giverny museum credits the critic Louis Leroy with coining the word.<sup class=\"cite\"><a data-src=\"mdig-monet\">[mdig-monet]</a></sup> Monet moved to Giverny in 1883, bought the property in 1890 and made the garden and water-lily pond he painted hundreds of times.<sup class=\"cite\"><a data-src=\"mdig-monet\">[mdig-monet]</a></sup></p><p>He was seventh in Artprice's ranking of artists at auction for 2025, with US$148.2 million including fees from only 31 lots.<sup class=\"cite\"><a data-src=\"ap-2025\">[ap-2025]</a></sup> In 2026 <i>Iris</i> made €50,045,000 with fees at Sotheby's Paris on 22 October.<sup class=\"cite\"><a data-src=\"ma-iris\">[ma-iris]</a></sup></p>"
+        },
+        {
+          "id": "explore",
+          "title": "Explore more",
+          "html": "<p>Portfolios on this site that connect with this one.</p><ul><li><a href=\"#artist-vincent-van-gogh\">Vincent van Gogh</a>: took Impressionist colour somewhere more personal</li><li><a href=\"#artist-gustav-klimt\">Gustav Klimt</a>: square, patterned landscapes painted at the same time as the water lilies</li><li><a href=\"#artist-henri-matisse\">Henri Matisse</a>: colour pushed further, in the next generation of French painters</li></ul>"
+        }
+      ],
+      "works": [
+        {
+          "title": "Impression, Sunrise",
+          "year": "1873",
+          "medium": "To confirm",
+          "size": "To confirm",
+          "note": "Musée Marmottan Monet, Paris.",
+          "src": [
+            "met-monet"
+          ],
+          "tone": "#C87A4E"
+        },
+        {
+          "title": "Haystacks (Effect of Snow and Sun)",
+          "year": "1891",
+          "medium": "Oil on canvas",
+          "size": "To confirm",
+          "note": "The Metropolitan Museum of Art, New York.",
+          "src": [
+            "met-monet"
+          ],
+          "tone": "#B8A88A"
+        },
+        {
+          "title": "Water Lilies",
+          "year": "1916 to 1919",
+          "medium": "Oil on canvas",
+          "size": "To confirm",
+          "note": "The Metropolitan Museum of Art, New York.",
+          "src": [
+            "met-monet"
+          ],
+          "tone": "#5E8A7A"
+        }
+      ],
+      "timeline": [
+        {
+          "when": "1840",
+          "what": "Born in Paris.",
+          "src": [
+            "mdig-monet"
+          ]
+        },
+        {
+          "when": "1873",
+          "what": "Impression, Sunrise.",
+          "src": [
+            "met-monet"
+          ]
+        },
+        {
+          "when": "1874",
+          "what": "Shows at the first independent exhibition.",
+          "src": [
+            "met-monet"
+          ]
+        },
+        {
+          "when": "1883",
+          "what": "Moves to Giverny.",
+          "src": [
+            "mdig-monet"
+          ]
+        },
+        {
+          "when": "1891",
+          "what": "Haystacks series.",
+          "src": [
+            "met-monet"
+          ]
+        },
+        {
+          "when": "1894",
+          "what": "Rouen Cathedral series.",
+          "src": [
+            "met-monet"
+          ]
+        },
+        {
+          "when": "1926",
+          "what": "Dies at Giverny, aged 86.",
+          "src": [
+            "mdig-monet",
+            "met-monet"
+          ]
+        },
+        {
+          "when": "2025",
+          "what": "Seventh among artists at auction worldwide.",
+          "src": [
+            "ap-2025"
+          ]
+        }
+      ],
+      "seen": "<p><i>Impression, Sunrise</i> is at the Musée Marmottan Monet in Paris, and the Metropolitan Museum in New York holds Haystacks, Rouen Cathedral and Water Lilies paintings.<sup class=\"cite\"><a data-src=\"met-monet\">[met-monet]</a></sup></p>",
+      "related": [
+        "a-how-to-look-at-a-painting",
+        "a-oil-and-acrylic"
+      ],
+      "research": [
+        "Whether the Champ d'avoine et coquelicots sold in 2022 and 2026 is the same canvas"
+      ]
+    },
+    {
+      "published": true,
+      "checked": "1 December 2026",
+      "slug": "henri-matisse",
+      "name": "Henri Matisse",
+      "letter": "M",
+      "ghostWords": [
+        "Painted",
+        "with",
+        "scissors."
+      ],
+      "tag": "Fauvism",
+      "place": "Le Cateau-Cambrésis, Paris and Nice",
+      "tone": "#2E6BA8",
+      "heroTone": "#2E6BA8",
+      "summary": "The French painter of bold, flat colour who, late in life, cut his pictures out of painted paper.",
+      "dek": "Henri Matisse came to painting late, as a law clerk recovering from illness. Within fifteen years critics were calling him a wild beast for his colour. In his seventies, too ill to stand at the easel, he began drawing with scissors.",
+      "glance": [
+        [
+          "Born",
+          "Le Cateau-Cambrésis, 31 December 1869",
+          [
+            "moma-matisse"
+          ]
+        ],
+        [
+          "Died",
+          "3 November 1954",
+          [
+            "moma-matisse"
+          ]
+        ],
+        [
+          "Studied with",
+          "Gustave Moreau, from 1892",
+          [
+            "moma-matisse"
+          ]
+        ],
+        [
+          "Label",
+          "Fauvism",
+          [
+            "moma-matisse"
+          ]
+        ],
+        [
+          "2025 at auction",
+          "Eighth worldwide, US$135.2 million with fees",
+          [
+            "ap-2025"
+          ]
+        ]
+      ],
+      "sections": [
+        {
+          "id": "bio",
+          "title": "Who was Henri Matisse?",
+          "html": "<p>Matisse was working as a law clerk when he took up painting at 19, while recovering from appendicitis.<sup class=\"cite\"><a data-src=\"nga-matisse\">[nga-matisse]</a></sup><sup class=\"cite\"><a data-src=\"moma-matisse\">[moma-matisse]</a></sup> From 1892 he studied with Gustave Moreau.<sup class=\"cite\"><a data-src=\"moma-matisse\">[moma-matisse]</a></sup></p>"
+        },
+        {
+          "id": "style",
+          "title": "Style and technique",
+          "html": "<p>Summers in Saint-Tropez and Collioure in 1904 and 1905 produced paintings of bright, clashing colour, and critics called the painters fauves, wild beasts.<sup class=\"cite\"><a data-src=\"moma-matisse\">[moma-matisse]</a></sup> He went on to flat planes of colour held by curving outlines, and called his aim construction by means of colour.<sup class=\"cite\"><a data-src=\"moma-matisse\">[moma-matisse]</a></sup> His essay Notes of a Painter came out in 1908.<sup class=\"cite\"><a data-src=\"moma-matisse\">[moma-matisse]</a></sup></p><h3>How to read one</h3><p>Our reading: ignore the subject for a moment and look at where each colour sits. A wall, a dress and a tablecloth often carry the same weight, and the picture is held together by that balance rather than by depth.</p>"
+        },
+        {
+          "id": "life",
+          "title": "Life and career",
+          "html": "<p>He worked in Morocco in 1912 and 1913 and lived in Nice from late 1917 to 1930.<sup class=\"cite\"><a data-src=\"moma-matisse\">[moma-matisse]</a></sup> In his seventies, when illness stopped him painting at the easel, he made cut-outs from painted paper, among them the book <i>Jazz</i> (1947) and designs for the Chapel of the Rosary in Vence.<sup class=\"cite\"><a data-src=\"nga-matisse\">[nga-matisse]</a></sup><sup class=\"cite\"><a data-src=\"moma-matisse\">[moma-matisse]</a></sup></p><p>He was eighth in Artprice's ranking of artists at auction for 2025, with US$135.2 million including fees, and set a record of US$32.3 million that year.<sup class=\"cite\"><a data-src=\"ap-2025\">[ap-2025]</a></sup> In 2026 <i>La Chaise lorraine</i> (1919) made US$48,405,000 with fees at Sotheby's New York on 19 May.<sup class=\"cite\"><a data-src=\"ma-chaise-lorraine\">[ma-chaise-lorraine]</a></sup></p>"
+        },
+        {
+          "id": "explore",
+          "title": "Explore more",
+          "html": "<p>Portfolios on this site that connect with this one.</p><ul><li><a href=\"#artist-pablo-picasso\">Pablo Picasso</a>: another painter who changed modern art from Paris in the same years</li><li><a href=\"#artist-wassily-kandinsky\">Wassily Kandinsky</a>: colour as the main subject</li><li><a href=\"#artist-beatriz-milhazes\">Beatriz Milhazes</a>: bright cut and layered colour today</li></ul>"
+        }
+      ],
+      "works": [
+        {
+          "title": "Jazz",
+          "year": "1947",
+          "medium": "Book with cut-out designs",
+          "size": "To confirm",
+          "note": "One of the late cut-out projects.",
+          "src": [
+            "moma-matisse"
+          ],
+          "tone": "#2E6BA8"
+        },
+        {
+          "title": "Chapel of the Rosary, Vence",
+          "year": "To confirm",
+          "medium": "Chapel design",
+          "size": "To confirm",
+          "note": "Named by MoMA among the late projects.",
+          "src": [
+            "moma-matisse"
+          ],
+          "tone": "#D9B42E"
+        },
+        {
+          "title": "La Chaise lorraine",
+          "year": "1919",
+          "medium": "Oil on canvas",
+          "size": "To confirm",
+          "note": "Sold for US$48,405,000 with fees, Sotheby's New York, 19 May 2026.",
+          "src": [
+            "ma-chaise-lorraine"
+          ],
+          "tone": "#8A5E3E"
+        }
+      ],
+      "timeline": [
+        {
+          "when": "1869",
+          "what": "Born on 31 December.",
+          "src": [
+            "moma-matisse"
+          ]
+        },
+        {
+          "when": "1892",
+          "what": "Studies with Gustave Moreau.",
+          "src": [
+            "moma-matisse"
+          ]
+        },
+        {
+          "when": "1905",
+          "what": "Called a fauve.",
+          "src": [
+            "moma-matisse"
+          ]
+        },
+        {
+          "when": "1908",
+          "what": "Publishes Notes of a Painter.",
+          "src": [
+            "moma-matisse"
+          ]
+        },
+        {
+          "when": "1917",
+          "what": "Settles in Nice.",
+          "src": [
+            "moma-matisse"
+          ]
+        },
+        {
+          "when": "1947",
+          "what": "Jazz.",
+          "src": [
+            "moma-matisse"
+          ]
+        },
+        {
+          "when": "1954",
+          "what": "Dies on 3 November.",
+          "src": [
+            "moma-matisse"
+          ]
+        },
+        {
+          "when": "2025",
+          "what": "Eighth among artists at auction worldwide.",
+          "src": [
+            "ap-2025"
+          ]
+        }
+      ],
+      "seen": "<p>The Chapel of the Rosary in Vence was designed by him, and the National Gallery of Art in Washington and MoMA in New York both have large holdings.<sup class=\"cite\"><a data-src=\"moma-matisse\">[moma-matisse]</a></sup><sup class=\"cite\"><a data-src=\"nga-matisse\">[nga-matisse]</a></sup></p>",
+      "related": [
+        "a-how-to-look-at-a-painting",
+        "a-oil-and-acrylic"
+      ],
+      "research": [
+        "Exact completion date of the Vence chapel",
+        "Size of La Chaise lorraine"
+      ]
+    },
+    {
+      "published": true,
+      "checked": "1 December 2026",
+      "slug": "marc-chagall",
+      "name": "Marc Chagall",
+      "letter": "C",
+      "ghostWords": [
+        "A",
+        "cow,",
+        "a",
+        "village,",
+        "upside",
+        "down."
+      ],
+      "tag": "Painting and prints",
+      "place": "Vitebsk, Paris and the south of France",
+      "tone": "#3A4E9C",
+      "heroTone": "#3A4E9C",
+      "summary": "The painter, printmaker and designer from Vitebsk who built his pictures from memory and feeling rather than logic.",
+      "dek": "Marc Chagall grew up in a Hasidic Jewish community near Vitebsk and arrived in Paris in 1910. His pictures float: lovers, animals and houses drift where memory puts them. He also made stained glass, stage designs and a vast number of prints.",
+      "glance": [
+        [
+          "Born",
+          "Vitebsk, now Belarus, 7 July 1887",
+          [
+            "brit-chagall"
+          ]
+        ],
+        [
+          "Died",
+          "Saint-Paul, France, 28 March 1985",
+          [
+            "brit-chagall"
+          ]
+        ],
+        [
+          "Media",
+          "Painting, prints, stained glass, stage design",
+          [
+            "brit-chagall"
+          ]
+        ],
+        [
+          "Paris",
+          "From 1910, at La Ruche",
+          [
+            "moma-chagall-village"
+          ]
+        ],
+        [
+          "2025 at auction",
+          "Ninth worldwide, US$119.7 million with fees",
+          [
+            "ap-2025"
+          ]
+        ]
+      ],
+      "sections": [
+        {
+          "id": "bio",
+          "title": "Who was Marc Chagall?",
+          "html": "<p>Chagall grew up in a Hasidic Jewish community and moved to Paris in 1910, where he lived at La Ruche, a building of artists' studios.<sup class=\"cite\"><a data-src=\"moma-chagall-village\">[moma-chagall-village]</a></sup> Besides painting he designed sets for plays and ballets, etched illustrations to the Bible and made stained-glass windows.<sup class=\"cite\"><a data-src=\"brit-chagall\">[brit-chagall]</a></sup></p>"
+        },
+        {
+          "id": "style",
+          "title": "Style and technique",
+          "html": "<p>Britannica describes his pictures as put together from emotional and poetic associations rather than pictorial logic.<sup class=\"cite\"><a data-src=\"brit-chagall\">[brit-chagall]</a></sup> In <i>I and the Village</i> (1911), a peasant and a cow look at each other along a line linking their eyes, a woman milks a cow, and some houses stand upside down; MoMA links its broken planes to Cubism.<sup class=\"cite\"><a data-src=\"moma-chagall-village\">[moma-chagall-village]</a></sup></p><h3>How to read one</h3><p>Our reading: treat it as memory, not as a scene. Things are big because they mattered and upside down because that is how they come back.</p>"
+        },
+        {
+          "id": "life",
+          "title": "Life and career",
+          "html": "<p>He was ninth in Artprice's ranking of artists at auction for 2025, with US$119.7 million including fees from 1,824 lots sold, and 942 more unsold.<sup class=\"cite\"><a data-src=\"ap-2025\">[ap-2025]</a></sup> Most are prints. His highest result of 2026 so far is HK$49,700,000 with fees for <i>Les paysans</i> (1971) at Sotheby's Hong Kong on 28 September.<sup class=\"cite\"><a data-src=\"ma-paysans\">[ma-paysans]</a></sup></p>"
+        },
+        {
+          "id": "words",
+          "title": "In their own words",
+          "html": "<blockquote>Lines, angles, triangles, squares carried me far away to enchanting horizons.<cite>Chagall, quoted by the Museum of Modern Art<sup class=\"cite\"><a data-src=\"moma-chagall-village\">[moma-chagall-village]</a></sup></cite></blockquote>"
+        },
+        {
+          "id": "explore",
+          "title": "Explore more",
+          "html": "<p>Portfolios on this site that connect with this one.</p><ul><li><a href=\"#artist-pablo-picasso\">Pablo Picasso</a>: the Cubism Chagall met in Paris</li><li><a href=\"#artist-rene-magritte\">René Magritte</a>: impossible pictures made with a straight face</li><li><a href=\"#artist-frida-kahlo\">Frida Kahlo</a>: a painter of memory and identity</li></ul>"
+        }
+      ],
+      "works": [
+        {
+          "title": "I and the Village",
+          "year": "1911",
+          "medium": "Oil on canvas",
+          "size": "192.1 x 151.4 cm",
+          "note": "Museum of Modern Art, New York. The title came from the poet Blaise Cendrars.",
+          "src": [
+            "moma-chagall-village"
+          ],
+          "tone": "#3E8A5E"
+        },
+        {
+          "title": "Bible etchings",
+          "year": "To confirm",
+          "medium": "Etching",
+          "size": "To confirm",
+          "note": "A large series of illustrations to the Bible.",
+          "src": [
+            "brit-chagall"
+          ],
+          "tone": "#5A5048"
+        },
+        {
+          "title": "Les paysans",
+          "year": "1971",
+          "medium": "Oil, tempera, coloured ink and sawdust on canvas",
+          "size": "To confirm",
+          "note": "Sold for HK$49,700,000 with fees, Sotheby's Hong Kong, 28 September 2026.",
+          "src": [
+            "ma-paysans"
+          ],
+          "tone": "#3A4E9C"
+        }
+      ],
+      "timeline": [
+        {
+          "when": "1887",
+          "what": "Born in Vitebsk on 7 July.",
+          "src": [
+            "brit-chagall"
+          ]
+        },
+        {
+          "when": "1910",
+          "what": "Moves to Paris.",
+          "src": [
+            "moma-chagall-village"
+          ]
+        },
+        {
+          "when": "1911",
+          "what": "I and the Village.",
+          "src": [
+            "moma-chagall-village"
+          ]
+        },
+        {
+          "when": "1985",
+          "what": "Dies in Saint-Paul on 28 March.",
+          "src": [
+            "brit-chagall"
+          ]
+        },
+        {
+          "when": "2025",
+          "what": "Ninth among artists at auction worldwide.",
+          "src": [
+            "ap-2025"
+          ]
+        }
+      ],
+      "seen": "<p><i>I and the Village</i> is at the Museum of Modern Art in New York.<sup class=\"cite\"><a data-src=\"moma-chagall-village\">[moma-chagall-village]</a></sup></p>",
+      "related": [
+        "a-how-prints-are-made",
+        "a-original-vs-print"
+      ],
+      "research": [
+        "Dates of the Bible etchings",
+        "Where his stained-glass windows can be seen"
+      ]
+    },
+    {
+      "published": true,
+      "checked": "1 December 2026",
+      "slug": "mark-rothko",
+      "name": "Mark Rothko",
+      "letter": "R",
+      "ghostWords": [
+        "Bands",
+        "of",
+        "colour,",
+        "stacked."
+      ],
+      "tag": "Abstraction",
+      "place": "Dvinsk and New York",
+      "tone": "#8A2E2E",
+      "heroTone": "#8A2E2E",
+      "summary": "The American painter, born in present-day Latvia, whose soft-edged bands of colour came to stand for Color Field painting.",
+      "dek": "Mark Rothko began with myths and Surrealist forms. By the late 1940s he had dropped the subject altogether: two or three soft blocks of colour, one above another, painted in thin layers so they seem to glow. He wanted them to carry the biggest feelings.",
+      "glance": [
+        [
+          "Born",
+          "Dvinsk, Russian Empire (now Daugavpils, Latvia), 25 September 1903",
+          [
+            "whitney-rothko"
+          ]
+        ],
+        [
+          "Moved",
+          "To the United States, aged ten",
+          [
+            "whitney-rothko"
+          ]
+        ],
+        [
+          "Died",
+          "1970",
+          [
+            "whitney-rothko"
+          ]
+        ],
+        [
+          "Label",
+          "Color Field painting",
+          [
+            "whitney-rothko"
+          ]
+        ],
+        [
+          "2025 at auction",
+          "Tenth worldwide, US$117.4 million with fees",
+          [
+            "ap-2025"
+          ]
+        ]
+      ],
+      "sections": [
+        {
+          "id": "bio",
+          "title": "Who was Mark Rothko?",
+          "html": "<p>Rothko was born in Dvinsk, then in Russia and now Daugavpils in Latvia, and emigrated to the United States at the age of ten.<sup class=\"cite\"><a data-src=\"whitney-rothko\">[whitney-rothko]</a></sup></p>"
+        },
+        {
+          "id": "style",
+          "title": "Style and technique",
+          "html": "<p>His early paintings were Surrealist in feeling, with forms taken from totems and myths.<sup class=\"cite\"><a data-src=\"whitney-rothko\">[whitney-rothko]</a></sup> By the late 1940s he had moved to pure abstraction: stacked horizontal bands of glowing colour, which came to stand for Color Field painting.<sup class=\"cite\"><a data-src=\"whitney-rothko\">[whitney-rothko]</a></sup> In <i>Four Darks in Red</i> (1958) the colours are laid in thin veils over a red ground, and his canvases of the late 1950s grew larger.<sup class=\"cite\"><a data-src=\"whitney-rothko\">[whitney-rothko]</a></sup></p><h3>How to read one</h3><p>Our reading: stand closer than feels natural and give it a minute. The edges are soft and the layers uneven, and the colour seems to move as your eyes adjust.</p>"
+        },
+        {
+          "id": "life",
+          "title": "Life and career",
+          "html": "<p>He was tenth in Artprice's ranking of artists at auction for 2025, with US$117.4 million including fees from only 12 lots.<sup class=\"cite\"><a data-src=\"ap-2025\">[ap-2025]</a></sup> In 2026 <i>No. 15 (Two Greens and Red Stripe)</i> (1964) made US$98,385,000 with fees at Christie's New York on 18 May.<sup class=\"cite\"><a data-src=\"ma-rothko-15\">[ma-rothko-15]</a></sup></p>"
+        },
+        {
+          "id": "words",
+          "title": "In their own words",
+          "html": "<p>The Whitney quotes him saying his paintings were about basic human emotions, naming tragedy, ecstasy and doom.<sup class=\"cite\"><a data-src=\"whitney-rothko\">[whitney-rothko]</a></sup></p>"
+        },
+        {
+          "id": "explore",
+          "title": "Explore more",
+          "html": "<p>Portfolios on this site that connect with this one.</p><ul><li><a href=\"#artist-gerhard-richter\">Gerhard Richter</a>: abstraction built in layers, a generation later</li><li><a href=\"#artist-wassily-kandinsky\">Wassily Kandinsky</a>: an earlier believer in colour carrying feeling</li><li><a href=\"#artist-s-h-raza\">S.H. Raza</a>: colour and form used for meditation</li></ul>"
+        }
+      ],
+      "works": [
+        {
+          "title": "Agitation of the Archaic",
+          "year": "1944",
+          "medium": "To confirm",
+          "size": "To confirm",
+          "note": "An early, myth-based picture. Whitney Museum of American Art.",
+          "src": [
+            "whitney-rothko"
+          ],
+          "tone": "#8A7A5E"
+        },
+        {
+          "title": "Entombment I",
+          "year": "1946",
+          "medium": "Painting",
+          "size": "To confirm",
+          "note": "Whitney Museum of American Art.",
+          "src": [
+            "whitney-rothko"
+          ],
+          "tone": "#6B5A4E"
+        },
+        {
+          "title": "Four Darks in Red",
+          "year": "1958",
+          "medium": "To confirm",
+          "size": "To confirm",
+          "note": "Thin veils of dark colour over red. Whitney Museum of American Art.",
+          "src": [
+            "whitney-rothko"
+          ],
+          "tone": "#8A2E2E"
+        }
+      ],
+      "timeline": [
+        {
+          "when": "1903",
+          "what": "Born in Dvinsk on 25 September.",
+          "src": [
+            "whitney-rothko"
+          ]
+        },
+        {
+          "when": "1944",
+          "what": "Agitation of the Archaic.",
+          "src": [
+            "whitney-rothko"
+          ]
+        },
+        {
+          "when": "1958",
+          "what": "Four Darks in Red.",
+          "src": [
+            "whitney-rothko"
+          ]
+        },
+        {
+          "when": "1970",
+          "what": "Dies.",
+          "src": [
+            "whitney-rothko"
+          ]
+        },
+        {
+          "when": "2025",
+          "what": "Tenth among artists at auction worldwide.",
+          "src": [
+            "ap-2025"
+          ]
+        }
+      ],
+      "seen": "<p>The Whitney Museum in New York holds <i>Agitation of the Archaic</i>, <i>Entombment I</i> and <i>Four Darks in Red</i>.<sup class=\"cite\"><a data-src=\"whitney-rothko\">[whitney-rothko]</a></sup></p>",
+      "related": [
+        "a-how-to-look-at-a-painting",
+        "a-oil-and-acrylic"
+      ],
+      "research": [
+        "Mediums and sizes of the Whitney works from the catalogue records",
+        "Place of death and the Rothko Chapel, with a source"
       ]
     }
   ],
