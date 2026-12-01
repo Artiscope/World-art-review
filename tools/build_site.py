@@ -13,6 +13,7 @@ An entry with "hidden": true is left out of the finished page.
 import json
 import os
 import re
+import unicodedata
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -389,6 +390,30 @@ def with_static(page, html):
     return page.replace("</head>", HIDE_STATIC + "</head>", 1)
 
 
+def az_letter(a):
+    """The A to Z initial: "letter" if given, else the first letter of the last word of the name."""
+    words = (a.get("name") or "").split()
+    return a.get("letter") or plain_initial(words[-1] if words else "")
+
+
+def plain_initial(w):
+    w = "".join(c for c in unicodedata.normalize("NFD", w) if not unicodedata.combining(c))
+    m = re.search(r"[^\W_]", w)
+    return m.group(0).upper() if m else ""
+
+
+def az_key(a):
+    """Filed by surname, or by the one name an artist works under, as on the A to Z page."""
+    if a.get("sortName"):
+        name = a["sortName"]
+    else:
+        words, letter = (a.get("name") or "").split(), az_letter(a)
+        i = max((k for k, w in enumerate(words) if plain_initial(w) == letter), default=-1)
+        name = " ".join(words[i:]) + ", " + " ".join(words[:i]) if i > 0 else (a.get("name") or "")
+    fold = lambda t: "".join(c for c in unicodedata.normalize("NFD", t) if not unicodedata.combining(c)).casefold()
+    return (az_letter(a), fold(name))
+
+
 def write_search_pages(out_dir, page, artists, articles, pages, data=None):
     url = site_url()
     publisher = {"@type": "Organization", "name": "Artiscope", "url": "https://grovegallery.com/"}
@@ -404,7 +429,7 @@ def write_search_pages(out_dir, page, artists, articles, pages, data=None):
     home = with_head(page, SITE_NAME, m.group(1) if m else "", url, home_ld)
     site_data = data or {}
     sources = site_data.get("sources") or {}
-    artist_links = [(url + "artists/%s/" % a["slug"], a["name"], plain(a.get("summary") or a.get("dek") or "", 200)) for a in live_artists]
+    artist_links = [(url + "artists/%s/" % a["slug"], a["name"], plain(a.get("summary") or a.get("dek") or "", 200)) for a in sorted(live_artists, key=az_key)]
     home_links = artist_links + [(url + "articles/%s/" % x["slug"], x.get("title") or "", plain(x.get("dek") or "", 200)) for x in articles if x.get("section") == "features"]
     home = with_static(home, static_list(SITE_NAME, m.group(1) if m else "", home_links))
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
