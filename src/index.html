@@ -1351,6 +1351,21 @@ const IC = {
 function c(id){ return `<sup class="cite"><a data-src="${id}">${id}</a></sup>`; }
 function ph(t){ return `<span class="placeholder">[${t}]</span>`; }
 function artistBy(slug){ return ARTISTS.find(a => a.slug === slug); }
+/* A to Z order, worked out from the name so a new artist slots in by itself. An artist is filed by
+   surname (the last word of the name), or by the one name they work under. "letter" in the content
+   overrides the initial where the family name comes first (Ai Weiwei, Zao Wou-Ki), and "sortName"
+   overrides the whole filing name if ever needed. Accents and capitals are ignored when sorting. */
+const AZ = new Intl.Collator('en', { sensitivity: 'base', numeric: true });
+function plainInitial(w){ return firstLetter(String(w||'').normalize('NFD').replace(/\p{M}/gu, '')); }
+function azLetter(a){ const w = String(a.name||'').trim().split(/\s+/); return a.letter || plainInitial(w[w.length-1]); }
+function fileAs(a){
+  if(a.sortName) return a.sortName;
+  const w = String(a.name||'').trim().split(/\s+/), L = azLetter(a);
+  let i = -1; for(let k = w.length-1; k >= 0; k--){ if(plainInitial(w[k]) === L){ i = k; break; } }
+  return i > 0 ? w.slice(i).join(' ') + ', ' + w.slice(0,i).join(' ') : a.name;
+}
+function byAZ(a, b){ return AZ.compare(azLetter(a), azLetter(b)) || AZ.compare(fileAs(a), fileAs(b)); }
+const azSorted = list => list.slice().sort(byAZ);
 function articleBy(slug){ return ARTICLES.find(a => a.slug === slug); }
 function esc(s){ return String(s).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m])); }
 /* The fixed words of the design. Edit default text in Artiscope Digital Home keeps changed ones in
@@ -1393,7 +1408,7 @@ function lines(parts, cls){ return parts.map(p => `<span class="ln"${p.b?` data-
 function words(text, cls){ return text.split(' ').map(w => `<span class="wd"><span${cls?` class="${cls}"`:''}>${w}</span></span>`).join(' '); }
 /* a work or article with no picture yet shows a plain lettered card; the note about the missing picture is only for editors */
 function firstLetter(t){ const m = stripTags(t||'').match(/[\p{L}\p{N}]/u); return m ? m[0].toUpperCase() : ''; }
-function tcard(item){ return `<span class="tcard" aria-hidden="true"><span class="tl">${esc(item.letter || firstLetter(item.name || item.title || ''))}</span></span>`; }
+function tcard(item){ return `<span class="tcard" aria-hidden="true"><span class="tl">${esc(item.letter || (item.name ? azLetter(item) : firstLetter(item.title || '')))}</span></span>`; }
 function plateFor(item, opts){
   opts = opts || {};
   const tone = item.heroTone && opts.hero ? item.heroTone : (item.tone || 'var(--paper-deep)');
@@ -1717,7 +1732,7 @@ function renderPalette(){
   let groups;
   if(!raw.trim()){
     groups = [
-      ['Artist portfolios', ARTISTS.map(a=>({title:a.name, dek:a.published?a.tag+(a.place?', '+a.place:''):'Portfolio in research', href:a.published?`#artist-${a.slug}`:'#research', tone:a.tone, image:a.image}))],
+      ['Artist portfolios', azSorted(ARTISTS).map(a=>({title:a.name, dek:a.published?a.tag+(a.place?', '+a.place:''):'Portfolio in research', href:a.published?`#artist-${a.slug}`:'#research', tone:a.tone, image:a.image}))],
       ['Start reading', ARTICLES.slice(0,4).map(a=>({title:a.title, dek:a.kicker, href:`#a-${a.slug}`, tone:a.tone, image:a.image}))]
     ];
   } else {
@@ -2189,7 +2204,7 @@ const SECTIONS = {
   <section class="band paper feat inner" id="${id}" data-artists="${esc(feat.map(a=>a.slug).join(' '))}" data-limit="${Number(st.limit)||3}">
     <div class="top">
       <div class="badge" data-in data-from='{"opacity":0,"scale":0.9}' data-cfg='{"tension":220,"friction":22}'><b id="featNo${x}">No. 1</b><small>${T(st.badge)}</small></div>
-      <a class="card" id="featCard${x}" href="#artist-${feat[0].slug}" data-in data-from='{"opacity":0,"y":24}' data-cfg='{"tension":200,"friction":26}' data-delay="120"><span class="letter" id="featLetter${x}">${feat[0].letter}</span><div><h3 id="featName${x}">${esc(feat[0].name)}</h3><p id="featSum${x}">${esc(feat[0].summary)}</p></div></a>
+      <a class="card" id="featCard${x}" href="#artist-${feat[0].slug}" data-in data-from='{"opacity":0,"y":24}' data-cfg='{"tension":200,"friction":26}' data-delay="120"><span class="letter" id="featLetter${x}">${azLetter(feat[0])}</span><div><h3 id="featName${x}">${esc(feat[0].name)}</h3><p id="featSum${x}">${esc(feat[0].summary)}</p></div></a>
     </div>
     <h2 class="ghost" id="ghost${x}" aria-label="${esc((feat[0].ghostWords||[]).join(' '))}">
       <div class="row"><span class="w" data-px="-3,3"><span></span></span><span class="w" data-px="3,-3"><span></span></span></div>
@@ -2403,7 +2418,7 @@ const LIBRARY = {
   /* a card for each chosen artist, linking to the portfolio; none chosen shows every published artist */
   'artist-cards'(st, id){
     const chosen = (Array.isArray(st.artists) ? st.artists : []).map((x,i) => ({ v: x && typeof x === 'object' ? x.v : x, hidden: !!(x && typeof x === 'object' && x.hidden), i })).filter(x => !x.hidden);
-    const list = chosen.length ? chosen.map(c => ({ a: ARTISTS.find(a => a.slug === c.v), i: c.i })).filter(x => x.a) : ARTISTS.filter(a => a.published).map(a => ({ a, i: -1 }));
+    const list = chosen.length ? chosen.map(c => ({ a: ARTISTS.find(a => a.slug === c.v), i: c.i })).filter(x => x.a) : azSorted(ARTISTS.filter(a => a.published)).map(a => ({ a, i: -1 }));
     return libWrap(st, id, 'artist-cards', libHead(st) + `<div class="agrid">${list.map((x,k) => { const card = artistCard(x.a, k); return x.i >= 0 ? card.replace('<a class="acard"', `<a class="acard" data-adh-b="artists.${x.i}"`) : card; }).join('')}</div>`);
   },
   /* email sign-up: the button opens the visitor's own email app with a request to join; the site sends and keeps nothing */
@@ -2524,7 +2539,7 @@ function wireFeatured(sec){
   };
   const show = (i, animate) => {
     fi = (i + feat.length) % feat.length; const a = feat[fi];
-    g('featNo').textContent = 'No. '+(fi+1); g('featLetter').textContent = a.letter; g('featName').textContent = a.name; g('featSum').textContent = a.summary;
+    g('featNo').textContent = 'No. '+(fi+1); g('featLetter').textContent = azLetter(a); g('featName').textContent = a.name; g('featSum').textContent = a.summary;
     g('featCard').href = '#artist-'+a.slug; g('featArt').href = '#artist-'+a.slug;
     g('featWall').innerHTML = wallLabel(a, [artistLine(a), glanceVal(a,'Medium')]);
     const old = g('featPlate');
@@ -2656,10 +2671,9 @@ function listHead(key, eyebrow, titleLines, dek){
 let azFilter = null;
 pages.artists = () => {
   const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
-  const have = new Set(ARTISTS.map(a=>a.letter));
-  /* filed by surname, or by the one name an artist works under */
-  const fileName = a => { const w = String(a.name||'').split(/\s+/); const i = w.findIndex(x => x.normalize('NFD').charAt(0).toUpperCase() === a.letter); return i > 0 ? w.slice(i).join(' ') + ' ' + w.slice(0,i).join(' ') : a.name; };
-  const list = ARTISTS.filter(a => !azFilter || a.letter===azFilter).sort((a,b)=>a.letter.localeCompare(b.letter) || fileName(a).localeCompare(fileName(b)));
+  const have = new Set(ARTISTS.map(azLetter));
+  /* filed by surname, or by the one name an artist works under (see fileAs) */
+  const list = azSorted(ARTISTS.filter(a => !azFilter || azLetter(a)===azFilter));
   return shell(listHead('artists', 'Artists A to Z', [{t:'Every artist,'},{t:'researched and sourced'}], 'Each portfolio brings together biography, documented works, a career timeline and the sources behind every fact. Portfolios marked in research are being compiled now.') + `
   <div class="azrow" role="group" aria-label="Filter by initial">${letters.map(l => have.has(l)?`<button type="button" class="chip" data-az="${l}" aria-pressed="${azFilter===l}">${l}</button>`:`<span>${l}</span>`).join('')}${azFilter?`<button type="button" class="chip" data-az="">Show all</button>`:''}</div>
   <p class="aznote">${W("az.note", "Filed by surname, or by the single name an artist works under.")}</p>
@@ -2671,7 +2685,7 @@ function listRow(a, i){
 function tileCard(a, i){
   const names = (a.artists||[]).map(s=>(ARTISTS.find(x=>x.slug===s)||{}).name).filter(Boolean);
   const pic = a.image || window.ADH_EDIT;
-  return `<a href="#a-${a.slug}"${pic?'':' class="noimg"'} data-in data-from='{"opacity":0,"y":30}' data-cfg='{"tension":180,"friction":26}' data-delay="${(i%3)*90}" data-hover data-hover-target=".plate" data-hfrom='{"scale":1}' data-hto='{"scale":1.03}' data-hcfg='{"tension":300,"friction":22}'>${pic ? plateFor(a,{note:esc(names.join(' and '))}) : `<span class="dc" aria-hidden="true">${esc(((ARTISTS.find(x=>x.slug===(a.artists||[])[0])||{}).letter) || firstLetter(a.title))}</span>`}<span class="k">${esc(a.kicker)}${names.length?' · '+esc(names.join(', ')):''}</span><span class="t">${esc(a.title)}</span><span class="d">${esc(a.dek)}</span><span class="m">${a.minutes} minute read</span></a>`;
+  return `<a href="#a-${a.slug}"${pic?'':' class="noimg"'} data-in data-from='{"opacity":0,"y":30}' data-cfg='{"tension":180,"friction":26}' data-delay="${(i%3)*90}" data-hover data-hover-target=".plate" data-hfrom='{"scale":1}' data-hto='{"scale":1.03}' data-hcfg='{"tension":300,"friction":22}'>${pic ? plateFor(a,{note:esc(names.join(' and '))}) : `<span class="dc" aria-hidden="true">${esc(((a => a ? azLetter(a) : '')(ARTISTS.find(x=>x.slug===(a.artists||[])[0]))) || firstLetter(a.title))}</span>`}<span class="k">${esc(a.kicker)}${names.length?' · '+esc(names.join(', ')):''}</span><span class="t">${esc(a.title)}</span><span class="d">${esc(a.dek)}</span><span class="m">${a.minutes} minute read</span></a>`;
 }
 function sectionPage(section, eyebrow, titleLines, dek){
   const tiles = section==='reviews' || section==='explained';
@@ -2908,7 +2922,7 @@ pages.standards = () => PAGES.pages.standards ? customPage('standards') : shell(
   </div></div>`);
 
 pages.research = () => {
-  const items = ARTISTS.slice().sort((x,y)=>x.name.localeCompare(y.name)).map(a => ({a, open:openItems(a)}));
+  const items = azSorted(ARTISTS).map(a => ({a, open:openItems(a)}));
   const total = items.reduce((n,x)=>n+x.open.length,0);
   return shell(listHead('research', 'Research desk',[{t:'What still needs'},{t:'to be added'}],'An internal checklist, drawn from the portfolios themselves. Each item disappears once the information is added. Not for the public site.') + `
   <p class="meta" style="padding:0 1.5rem 1.25rem">${items.length} artists, A to Z. ${total} items open across their portfolios.</p>
@@ -2940,7 +2954,7 @@ function portfolio(a){
   const related = (a.related||[]).map(s=>articleBy(s.replace(/^a-/,''))).filter(Boolean);
   TPL_NOW = ['artist', a.slug];
   return shell(`
-  ${pageHead('Artist portfolio', [{t:esc(a.name)}], esc(a.dek), `<a href="#artists">Artists</a><span aria-hidden="true">/</span><a href="#artists" data-letter="${a.letter}">${a.letter}</a><span aria-hidden="true">/</span><span>${esc(a.name)}</span>`)}
+  ${pageHead('Artist portfolio', [{t:esc(a.name)}], esc(a.dek), `<a href="#artists">Artists</a><span aria-hidden="true">/</span><a href="#artists" data-letter="${azLetter(a)}">${azLetter(a)}</a><span aria-hidden="true">/</span><span>${esc(a.name)}</span>`)}
   <div class="pf-top">
     <div>
       <div class="pf-art${a.image || window.ADH_EDIT ? '' : ' noimg'}" data-in data-from='{"opacity":0,"y":40,"scale":0.96}' data-cfg='{"tension":170,"friction":26}'>
