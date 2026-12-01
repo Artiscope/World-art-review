@@ -2666,7 +2666,23 @@ function artistCard(a, i){
 function listHead(key, eyebrow, titleLines, dek){
   const l = PAGES.lists && PAGES.lists[key];
   if(!l) return pageHead(eyebrow, titleLines, dek);
-  return pageHead(T(l.eyebrow), (l.heading||[]).map(t=>({t:T(t)})), l.intro ? T(l.intro) : '');
+  return pageHead(T(l.eyebrow), (l.heading||[]).map(t=>({t:T(t)})), l.intro ? T(withCounts(l.intro)) : '');
+}
+/* "{artists}" in a list page's introduction becomes the number of published artists, written in
+   words ("Fifty-four artists"), so the figure keeps up as portfolios are added. */
+const NUM_WORDS = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'];
+const TENS_WORDS = ['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
+function inWords(n){
+  if(n < 20) return NUM_WORDS[n];
+  if(n < 100) return TENS_WORDS[Math.floor(n/10)] + (n % 10 ? '-' + NUM_WORDS[n % 10] : '');
+  if(n < 1000) return NUM_WORDS[Math.floor(n/100)] + ' hundred' + (n % 100 ? ' and ' + inWords(n % 100) : '');
+  return String(n);
+}
+function withCounts(text){
+  return String(text).replace(/\{artists\}/g, (m, at, all) => {
+    const w = inWords(ARTISTS.filter(a => a.published).length);
+    return /(^|[.!?]\s+)$/.test(all.slice(0, at)) ? w.charAt(0).toUpperCase() + w.slice(1) : w;
+  });
 }
 let azFilter = null;
 pages.artists = () => {
