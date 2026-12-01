@@ -2,6 +2,12 @@
 
 A record of what the website agent did on each run, newest first.
 
+## Tuesday 1 December 2026 (photos for seven portfolios)
+Published: nothing yet.
+Drafts waiting: main photos for Klimt, Lichtenstein, Magritte, Monet, Matisse, Chagall and Rothko, all public domain or CC0 on Wikimedia Commons, credited (draft/2026-12-01-top-ten-photos).
+Checked: each photo's licence on its Commons file page.
+Needs you: say publish when happy.
+
 ## Tuesday 1 December 2026 (Tyeb Mehta)
 Published: Tyeb Mehta portfolio (works, timeline, quotes, 11 new sources) and the explainer "Tyeb Mehta's diagonal, explained", on the owner's "Publish".
 Checked: Christie's, Saffronart and Volte Una pages, DAG, ArtAsiaPacific, The National, JSTOR Daily and Wikipedia.

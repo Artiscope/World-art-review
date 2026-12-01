@@ -1116,6 +1116,48 @@
       "group": "Articles: Art explained",
       "label": "Tyeb Mehta's diagonal, explained",
       "filled": false
+    },
+    {
+      "id": "artist-gustav-klimt",
+      "group": "Artist main images",
+      "label": "Gustav Klimt",
+      "filled": true
+    },
+    {
+      "id": "artist-roy-lichtenstein",
+      "group": "Artist main images",
+      "label": "Roy Lichtenstein",
+      "filled": true
+    },
+    {
+      "id": "artist-rene-magritte",
+      "group": "Artist main images",
+      "label": "René Magritte",
+      "filled": true
+    },
+    {
+      "id": "artist-claude-monet",
+      "group": "Artist main images",
+      "label": "Claude Monet",
+      "filled": true
+    },
+    {
+      "id": "artist-henri-matisse",
+      "group": "Artist main images",
+      "label": "Henri Matisse",
+      "filled": true
+    },
+    {
+      "id": "artist-marc-chagall",
+      "group": "Artist main images",
+      "label": "Marc Chagall",
+      "filled": true
+    },
+    {
+      "id": "artist-mark-rothko",
+      "group": "Artist main images",
+      "label": "Mark Rothko",
+      "filled": true
     }
   ]
 }
