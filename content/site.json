@@ -3037,6 +3037,13 @@
       "date": "Sale closed 29 October 2026",
       "kind": "Auction lot page",
       "url": "https://www.tateward.com/auction/lot/lot-179---ben-eine-british-1970--scary-movember-edition-2019/?lot=29416"
+    },
+    "soth-splash-2020": {
+      "title": "Sotheby's Contemporary Art Evening Auction totals £92.5 million in London",
+      "pub": "Sotheby's, London",
+      "date": "11 February 2020",
+      "kind": "Auction house press release",
+      "url": "https://www.sothebys.com/en/press/Sothebys-Contemporary-Art-Evening-Auction-Totals-%C2%A392.5-million-in-London"
     }
   },
   "artists": [
@@ -8242,7 +8249,7 @@
       "summary": "The Yorkshire-born painter of California swimming pools, double portraits and, late in life, landscapes drawn on an iPad, who worked in almost every medium he came across.",
       "dek": "David Hockney moved between Bradford, London, Los Angeles and Normandy, and between oil, acrylic, photography, photocopiers and tablets. He died in June 2026, aged 88.",
       "heroCredit": "Photo: Connaissance des Arts, 2017, CC BY 3.0",
-      "checked": "25 November 2026",
+      "checked": "1 December 2026",
       "glance": [
         [
           "Born",
@@ -8320,9 +8327,10 @@
           "year": "1967",
           "medium": "Acrylic on cotton duck",
           "size": "about 2.5 m square",
-          "note": "A splash in a Los Angeles swimming pool, painted in 1967. Tate.",
+          "note": "A splash in a Los Angeles swimming pool, painted in 1967. It belongs to Tate, so it is not on the market. The one that sold is its smaller forerunner, The Splash (1966): Sotheby's London, 11 February 2020, £23,117,000 with premium.",
           "src": [
-            "tate-bigger-splash"
+            "tate-bigger-splash",
+            "soth-splash-2020"
           ],
           "tone": "#5DADE2"
         },
