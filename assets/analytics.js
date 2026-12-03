@@ -7,7 +7,7 @@
   'use strict';
   var GA4_ID = 'G-HGJC8FB4NY';                 // this site's GA4 measurement ID, e.g. 'G-ABC123XYZ'. Empty = switched off.
   var WEBSITE = 'worldartreview.com';
-  var PRIVACY = '/#page-privacy';       // this site's privacy page
+  var PRIVACY = '/privacy/';       // this site's privacy page
 
   var KEY = 'site-stats-consent';
   if (!/^G-[A-Z0-9]{4,}$/.test(GA4_ID)) return;
