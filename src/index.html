@@ -1978,7 +1978,7 @@ function headerHTML(dark){
   return `<header class="hdr${dark?' dark':' on-green'}">
     ${L ? `<div class="hside">${nav}${L}</div>` : nav}
     ${C ? `<div class="hmid">${centre}${C}</div>` : centre}
-    <div class="right">${headLogos('R')}<button type="button" class="wordbtn hdrword hsearch" data-search aria-label="${W("menu.search", "Search")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>${W("menu.search", "Search")}</span></button><button type="button" class="wordbtn hdrword" data-sub>${W("menu.subscribe", "Subscribe")}</button><button type="button" class="wordbtn hdrword menubtn" data-menu aria-label="${W("sr.open-menu", "Open menu")}">${W("menu.open", "Menu")}</button></div>
+    <div class="right">${headLogos('R')}<button type="button" class="wordbtn hdrword hsearch" data-search aria-label="${W("menu.search", "Search")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>${W("menu.search", "Search")}</span></button><button type="button" class="wordbtn hdrword" data-sub>${W("menu.subscribe", "Subscribe")}</button><button type="button" class="wordbtn hdrword menubtn" data-menu aria-controls="menu" aria-expanded="false" aria-label="${W("sr.open-menu", "Open menu")}">${W("menu.open", "Menu")}</button></div>
   </header>`;
 }
 
@@ -1988,6 +1988,7 @@ function openMenu(){
   if(menuOpen) return; menuOpen = true; menuLast = document.activeElement;
   const m = $('menu'), bg = $('menuBg'), p = $('menuPanel');
   m.classList.add('open'); m.setAttribute('aria-hidden','false');
+  document.querySelectorAll('[data-menu]').forEach(b => b.setAttribute('aria-expanded','true'));
   lockScroll();
   springTo(bg, {opacity:0}, {opacity:1}, {tension:260, friction:30}, applyT(bg));
   springTo(p, {opacity:0, y:-24}, {opacity:1, y:0}, {tension:220, friction:28}, applyT(p));
@@ -1999,6 +2000,7 @@ function closeMenu(){
   if(!menuOpen) return; menuOpen = false;
   const m = $('menu'), bg = $('menuBg'), p = $('menuPanel');
   m.classList.remove('open'); m.setAttribute('aria-hidden','true');
+  document.querySelectorAll('[data-menu]').forEach(b => b.setAttribute('aria-expanded','false'));
   setTimeout(() => { if(!menuOpen){ bg.style.opacity = '0'; p.style.opacity = '0'; } }, 700);
   springTo(bg, {opacity:1}, {opacity:0}, {tension:260, friction:30}, applyT(bg));
   springTo(p, {opacity:1, y:0}, {opacity:0, y:-24}, {tension:220, friction:28}, applyT(p), () => { m.classList.remove('open'); m.setAttribute('aria-hidden','true'); });
@@ -2320,9 +2322,10 @@ function libWrap(st, id, type, inner, extra){
   <section class="${cls} inner lib lib-${type}${extra?' '+extra:''}" id="${id}"${style?` style="${style}"`:''}><div class="sec-in">${inner}</div></section>`;
 }
 function dark(hex){ const n = parseInt(hex.slice(1),16); const r=(n>>16)&255, g=(n>>8)&255, b=n&255; return (0.2126*r+0.7152*g+0.0722*b) < 140; }
-function libHead(st){
+function libHead(st, tag){
+  const h = tag === 'h1' ? 'h1' : 'h2';
   return (st.eyebrow ? `<span class="eyebrow">${T(st.eyebrow)}</span>` : '') +
-    (st.heading && st.heading.length ? `<h2 class="h2" data-in="lines">${lines((st.heading||[]).map(t=>({t:T(t)})))}</h2>` : '');
+    (st.heading && st.heading.length ? `<${h} class="h2" data-in="lines">${lines((st.heading||[]).map(t=>({t:T(t)})))}</${h}>` : '');
 }
 function libImage(st, cls){
   const item = { image: picSrc(st.image), alt: st.alt || '', tone: 'var(--paper-deep)' };
@@ -2446,7 +2449,7 @@ const LIBRARY = {
   'contact-form'(st, id){
     const onGreen = bandOf(st).cls.includes('on-green');
     const topics = (Array.isArray(st.topics) ? st.topics : []).map((t,i) => ({t,i})).filter(x => typeof x.t === 'string' && x.t.trim());
-    return libWrap(st, id, 'contact-form', `<div class="mf-grid"><div class="mf-head">${libHead(st)}${st.text ? `<p class="lead">${T(String(st.text).trim())}</p>` : ''}</div>`+
+    return libWrap(st, id, 'contact-form', `<div class="mf-grid"><div class="mf-head">${libHead(st, 'h1')}${st.text ? `<p class="lead">${T(String(st.text).trim())}</p>` : ''}</div>`+
       `<form class="mailform" data-mailform="contact" novalidate><div class="mf-row"><label class="mf">${W("form.your-name", "Your name")}<input name="name" type="text" autocomplete="name" required maxlength="120"></label><label class="mf">${W("form.email", "Your email")}<input name="email" type="email" autocomplete="email" required maxlength="254"></label></div>`+
       (topics.length ? `<label class="mf">${W("form.topic", "What it is about")}<select name="topic">${topics.map(x => `<option data-adh-b="topics.${x.i}">${T(x.t.trim())}</option>`).join('')}</select></label>` : '')+
       `<label class="mf">${W("form.message", "Your message")}<textarea name="message" rows="6" required maxlength="5000"></textarea></label><div class="hp" aria-hidden="true"><input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"></div>`+
